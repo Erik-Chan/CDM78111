@@ -1,11 +1,11 @@
-\documentclass[11pt]{amsart}
+\documentclass[11pt]{cdmart}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %            DO NOT MODIFY THESE FOLLOWING LINES                     %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\issueinfo{00}{0}{Month}{Year}
-\copyrightinfo{2008}{University of Calgary}
+\issueinfo{21}{1}{February}{2026}
+
 \pagespan{1}{2}
 \PII{ISSN 1715-0868}
 \include{cdmstdcmds}
@@ -65,7 +65,7 @@
 Villeurbanne, France et Department of Mathematics and Statistics, University of Calgary, Calgary, Alberta, Canada}
 \email{pouzet@univ-lyon1.fr}
 
-\author{Imed Zaguia*}
+\author{Imed Zaguia}
 \address{Department of Mathematics \& Computer Science, Royal Military College of Canada,
 P.O.Box 17000, Station Forces, Kingston, Ontario, Canada K7K 7B4}
 \email{zaguia@rmc.ca}
@@ -77,7 +77,7 @@ P.O.Box 17000, Station Forces, Kingston, Ontario, Canada K7K 7B4}
 %\address{}
 %\email{}
 
-\date{(date1), and in revised form (date2).}
+\date{September 13, 2023, and in revised form May 28, 2025.}
 \subjclass[2000]{05C30, 06F99, 05A05, 03C13}
 \keywords{ordered set; relational structure; indecomposability; prime; graph; permutation; permutation graph; age; hereditary class; well-quasi-order; uniformly recurrent sequences; pin sequences}
 
@@ -86,7 +86,7 @@ P.O.Box 17000, Station Forces, Kingston, Ontario, Canada K7K 7B4}
 % multiple \thanks entries. They generate footnotes without
 % tags, so you must be explicit about which authors are
 % thanking whom.
-\thanks{*Corresponding author. Supported by Canadian Defence Academy Research Program, NSERC and LABEX MILYON (ANR-10-LABX-0070) of Universit\'e de Lyon within the program ''Investissements d'Avenir (ANR-11-IDEX-0007'' operated by the French National Research Agency (ANR)}
+\thanks{Corresponding author: Imed Zaguia. Supported by Canadian Defence Academy Research Program, NSERC and LABEX MILYON (ANR-10-LABX-0070) of Universit\'e de Lyon within the program ''Investissements d'Avenir (ANR-11-IDEX-0007'' operated by the French National Research Agency (ANR)}
 
 \begin{abstract}
 This paper is a contribution to the study of hereditary classes of finite graphs. We  classify these classes according to the number of prime structures they contain. We consider such classes that are \emph{minimal prime}: classes that contain infinitely many primes but every proper hereditary subclass contains only finitely many primes. We give a complete description of such classes. In fact, each one of these classes is a well-quasi-ordered age and there are uncountably many of them. Eleven of these ages are almost multichainable; they remain well-quasi-ordered when labels from a well-quasi-ordering are added, hence have finitely many bounds. Five ages among them are exhaustible. Among the remaining ones, only countably many remain well-quasi-ordered when one label is added, and these have finitely many bounds (except for the age of the infinite path and its complement). The others have infinitely many bounds.
@@ -101,7 +101,7 @@ Our  results  hint towards the truth of three  conjectures. One stating that if 
 Our description  of minimal prime classes uses a description of minimal prime graphs \cite{pouzet-zaguia2009} and previous work by Sobrani \cite{sobranithesis, sobranietat} and the authors \cite{oudrar, pouzettr}  on properties of uniformly recurrent words and the associated graphs. The completeness of our description is based on classification results of Chudnovsky, Kim, Oum and Seymour \cite{chudnovsky} and  Malliaris and Terry \cite{malliaris}.
 \end{abstract}
 
-\maketitle
+\maketitle \blfootnote{\doclicenseThis}
 
 \section{Introduction and presentation of the results}
 This paper is a contribution to the study of hereditary classes of finite graphs.  We classify these classes according to their proper subclasses. With this idea, our simplest classes are those that contain finitely many proper subclasses, hence these classes are finite. At the next level, there are the classes that contain infinitely many proper subclasses, but every proper subclass contains only finitely many.  That is such classes are infinite but  proper subclasses are   finite. It is a simple exercise based on Ramsey's theorem that there are only two such classes: the class of finite cliques and the class of their complements (the class of finite independent sets).
@@ -109,7 +109,7 @@ This paper is a contribution to the study of hereditary classes of finite graphs
 %This result, which follows from Ramsey's theorem and the compactness theorem of first order logic,  is essentially due to Fra\"{\i}ss\'{e} who,  in the late forties, following the work of Cantor, Hausdorff and Sierpinski, pointed out the role of the quasi-ordering of embeddability and hereditary classes in the theory of relations (see his book \cite{fraisse} for an illustration).
 Pursuing this idea further, we would like to attach  a rank to each class, preferably an ordinal. If we do this, it turns out that a class has a rank if and only if the set of its proper subclasses ordered by set inclusion is well founded.  This latter condition amounts to the class being well-quasi-ordered (this follows from Higman's characterization of well-quasi-orders \cite{higman}). This puts forward the importance of  well-quasi-ordered hereditary classes.
 
-A basic construction of well-quasi-ordered hereditary classes of finite graphs and more generally of finite structures goes as follows: chose a finite hereditary class  of finite binary structures and take its closure under lexicographical sums over elements of the class. The fact that this latter class is well-quasi-ordered is a  consequence of a theorem  of Higman \cite{higman} . An important property of such a class is that it contains only finitely many prime structures (see Definition \ref{def:module}). A concrete example of such a class is the class of finite cographs (prime structures in this class have cardinality at most two). A natural question then arises: under what conditions a class that contains infinitely many primes is well-quasi-ordered?
+A basic construction of well-quasi-ordered hereditary classes of finite gra\-phs and more generally of finite structures goes as follows: chose a finite hereditary class  of finite binary structures and take its closure under lexicographical sums over elements of the class. The fact that this latter class is well-quasi-ordered is a  consequence of a theorem  of Higman \cite{higman} . An important property of such a class is that it contains only finitely many prime structures (see Definition \ref{def:module}). A concrete example of such a class is the class of finite cographs (prime structures in this class have cardinality at most two). A natural question then arises: under what conditions a class that contains infinitely many primes is well-quasi-ordered?
 
 Among  hereditary classes which contain  infinitely many prime members, we show that there are  minimal ones with respect to set inclusion (Theorem \ref{minimal}). Furthermore, we show that the minimal ones are well-quasi-ordered ages (Theorem \ref{thm:main1}).
 We obtain some general results that we are able to refine in some special cases like  graphs, ordered sets,  and bichains. We give a complete description of minimal prime ages of graphs (Theorem \ref{thm:charact-minimal-prime-ages}),  of posets, and bichains (Corollary \ref{cor:thm:charact-minimal-prime-ages-bichains}). It turns out that there are $2^{\aleph_0}$ such ages (Corollary \ref {thm:minprimeages}). Eleven  of these ages are almost multichainable; they  remain well-quasi-ordered when labels in a well-quasi-ordering are added, five  being exhaustible. Among the remaining ones, countably many remain well-quasi-ordered when one  label is added  and these have finitely many bounds (except for the age of the infinite path and its complement). The others have infinitely many bounds (Theorem \ref{thm:bound-uniform}).
@@ -123,10 +123,10 @@ Our classification result  hints towards the truthfulness of the following three
 \begin{enumerate}[$(1)$]
 \item If a hereditary class of finite graphs does not remain well-quasi-ordered when adding labels in a well-quasi ordered set to these graphs, then it is not well-quasi-ordered when we add just two constants to each of these graphs.
 
-\item If a hereditary class $\mathcal C$  of finite graphs does  remains  well-quasi-ordered when adding labels to these graphs in any  well-quasi ordered set, then the set of countable graphs whose age is included in $\mathcal C$ is well-quasi-ordered.
+\item If a hereditary class $\mathcal C$  of finite graphs remains  well-quasi-ordered when adding labels to these graphs in any  well-quasi ordered set, then the set of countable graphs whose age is included in $\mathcal C$ is well-quasi-ordered.
 
 
-\item Every  well-quasi-ordered hereditary class of finite graphs is better-quasi ordered in the sense of Nash-Williams \cite{nashwilliams1}.
+\item Every  well-quasi-ordered hereditary class of finite graphs is better-quasi ordered in the sense of Nash--Williams \cite{nashwilliams1}.
 \end{enumerate}
 
 \end{conjectures}
@@ -191,26 +191,26 @@ We denote by $\mathbf {I}(P)$, resp. $\mathbf {Id}(P)$,  the set of initial segm
 
 
 \subsection{Well-quasi-order}\label{section:w.q.o. -thm2-thm6}
-We recall the notions of well-quasi-order and of better-quasi-order; for further details see, {\it e.g.}, \cite{milner}.
-A poset is \emph{well-founded} if every nonempty subset has some minimal element. Such a poset has a \emph{level decomposition} $(P_{\alpha})_{\alpha< h(P)}$ indexed by ordinal numbers. Level $P_{\alpha}$ is the set of minimal elements of $P\setminus \bigcup \{P_{\beta}: \beta< \alpha\}$ and $h(P)$, the \emph{height} of $P$, is  the least ordinal $\alpha$ such that $P_{\alpha}= \emptyset$. The poset is \emph{level-finite} if each level $P_{\alpha}$ is finite.   A quasi-ordered-set  (quoset) $Q$  is \emph{well-quasi-ordered} (w.q.o.) if every infinite sequence of elements of $Q$ contains an infinite increasing subsequence. If $Q$ is an ordered set, this amounts to say that every nonempty subset of $Q$ contains finitely many minimal elements (this number being nonzero). Equivalently, $Q$ is w.q.o. if and only if it contains no infinite descending chain and no infinite antichain.
+We recall the notions of well-quasi-order and of better-quasi-order; for further details see, e.g., \cite{milner}.
+A poset is \emph{well-founded} if every nonempty subset has some minimal element. Such a poset has a \emph{level decomposition} $(P_{\alpha})_{\alpha< h(P)}$ indexed by ordinal numbers. Level $P_{\alpha}$ is the set of minimal elements of $P\setminus \bigcup \{P_{\beta}: \beta< \alpha\}$ and $h(P)$, the \emph{height} of $P$, is  the least ordinal $\alpha$ such that $P_{\alpha}= \emptyset$. The poset is \emph{level-finite} if each level $P_{\alpha}$ is finite.   A quasi-ordered-set  (quoset) $Q$  is \emph{well-quasi-ordered} (w.q.o.~) if every infinite sequence of elements of $Q$ contains an infinite increasing subsequence. If $Q$ is an ordered set, this amounts to say that every nonempty subset of $Q$ contains finitely many minimal elements (this number being nonzero). Equivalently, $Q$ is w.q.o.~~if and only if it contains no infinite descending chain and no infinite antichain.
 
-\subsubsection{Labelled classes} Among classes of structures which are w.q.o. under the embeddability quasi-order some remain  w.q.o. when the structures are labelled by the elements of a quasi-order. Precisely, let $\mathcal{C}$ be a class of relational structures, e.g.,  graphs, posets, etc., and $Q$ be  a quasi-ordered set or a poset. If $R\in \mathcal C$, a \emph{labelling of $R$ by $Q$} is any map $f$ from  the domain of $R$ into the domain of $Q$. Let   $\mathcal{C}\cdot Q$ denote the collection of $(R,f)$ where $R\in \mathcal{C}$ and $f: V(R)\rightarrow V(Q)$ is  a labelling. This class is quasi-ordered  by the order defined as follow: for every $(R,f), (R',f')\in \mathcal{C}\cdot Q$, $(R,f)\leq (R',f')$ if there exists an embedding $h: V(R)\rightarrow V(R')$ such that $f(x)\leq (f'\circ h)(x)$ for all $x\in V(R)$. We say that $\mathcal{C}$ is \emph{very well-quasi-ordered} (vw.q.o. for short) if for every finite $Q$, the class $\mathcal{C}\cdot Q$ is w.q.o. The class $\mathcal{C}$ is \emph{hereditary w.q.o.} if $\mathcal{C}\cdot Q$ is w.q.o. for every w.q.o. $Q$. The class $\mathcal{C}$ is $n$-w.q.o. if for every $n$-element poset $Q$, the poset $\mathcal{C}\cdot Q$ is w.q.o.  The class $\mathcal{C}$ is $n^{-}$-w.q.o. if the class $\mathcal C_{n^-}$ of $(R,a_1,\ldots,a_n)$ where $R\in \mathcal {C}$ and $a_1,\ldots,a_n\in V(R)$ is w.q.o.
+\subsubsection{Labelled classes} Among classes of structures which are w.q.o.~~under the embeddability quasi-order some remain  w.q.o.~ when the structures are labelled by the elements of a quasi-order. Precisely, let $\mathcal{C}$ be a class of relational structures, e.g.,  graphs, posets, etc., and $Q$ be  a quasi-ordered set or a poset. If $R\in \mathcal C$, a \emph{labelling of $R$ by $Q$} is any map $f$ from  the domain of $R$ into the domain of $Q$. Let   $\mathcal{C}\cdot Q$ denote the collection of $(R,f)$ where $R\in \mathcal{C}$ and $f: V(R)\rightarrow V(Q)$ is  a labelling. This class is quasi-ordered  by the order defined as follow: for every $(R,f), (R',f')\in \mathcal{C}\cdot Q$, $(R,f)\leq (R',f')$ if there exists an embedding $h: V(R)\rightarrow V(R')$ such that $f(x)\leq (f'\circ h)(x)$ for all $x\in V(R)$. We say that $\mathcal{C}$ is \emph{very well-quasi-ordered} (vw.q.o.~ for short) if for every finite $Q$, the class $\mathcal{C}\cdot Q$ is w.q.o. The class $\mathcal{C}$ is \emph{hereditary w.q.o.~} if $\mathcal{C}\cdot Q$ is w.q.o.~ for every w.q.o.~ $Q$. The class $\mathcal{C}$ is $n$-w.q.o.~ if for every $n$-element poset $Q$, the poset $\mathcal{C}\cdot Q$ is w.q.o. The class $\mathcal{C}$ is $n^{-}$-w.q.o.~ if the class $\mathcal C_{n^-}$ of $(R,a_1,\ldots,a_n)$ where $R\in \mathcal {C}$ and $a_1,\ldots,a_n\in V(R)$ is w.q.o.
 
 We do not know if these four notions are different. In the case of posets covered by two chains (that is of width at most two) we proved that they are identical \cite{pouzet-zaguia-wqo-2022}.
 
 We will use the notion of hereditary well-quasi-ordering  in  Theorems \ref{thm:finite-prime} and  \ref{thm:main2} and the notion of $1^-$-well-quasi-ordering in Lemma \ref{lem:noyau1}.
 We recall the following result (Proposition 2.2 of \cite{pouzet72}).
 
-\begin{theorem}\label{thm:bounds} Provided that the signature $s$ is bounded, the cardinality of bounds of  every hereditary and hereditary w.q.o. subclass of  $\Omega_{s}$ is bounded.
+\begin{theorem}\label{thm:bounds} Provided that the signature $s$ is bounded, the cardinality of bounds of  every hereditary and hereditary w.q.o.~ subclass of  $\Omega_{s}$ is bounded.
 \end{theorem}
 
-\subsubsection{Better-quasi-order}\label{subsubsection:bqo}  Prove that some classes of countable  structures  are w.q.o. under embeddability may require a strengthening of  that notion, e.g; the notion of \emph{better-quasi-order} (b.q.o) (see Subsection \ref{subsection:finitelymanyprimes}). The operational definition of b.q.o. is not intuitive. Since we are not going to  prove properties of   b.q.o.s, we use  the following  definition,  based on the idea of labelling considered above. Let $Q$ be a quasi-ordered set and $Q^{<\omega_1}$,  the set of maps $f: \alpha \rightarrow Q$, where $\alpha$ is any countable ordinal. If $f$ and $g$ are two such maps, we set $f\leq g$ if there is a one-to-one preserving map $h$ from the domain $\alpha$ into the domain $\beta $ of $g$ such that $f(\gamma)\leq g(h((\gamma))$ for all $\gamma< \alpha$. This relation is  a quasi-order; the quasi-ordered set  $Q$ is a \emph{better-quasi-order} if $Q^{<\omega_1}$ is w.q.o. We just recall that   b.q.o.'s are w.q.o.s.  As  for w.q.o.'s, finite sets and  well-ordered sets are b.q.o.'s, finite unions, finite products, subsets and images of b.q.o.s by order preserving maps are b.q.o.'s. But, contrarily to w.q.o.'s,  if $Q$ is b.q.o., then the set $\mathbf{I} (Q)$ of initial segments of $Q$  is b.q.o.  (see \cite{fraissetr} for more).  Nash-Williams 1965 \cite{nashwilliams1} p.700,  asserted  that "one  is inclined to  conjecture  that  most  w.q.o. sets which  arise in a reasonably  'natural'  manner  are likely to be b.q.o." It is not known if the answer is positive for hereditary classes of finite graphs. The first classes to consider are probably those which are minimal prime. As we will see later, due to the description, the minimal prime classes of finite graphs are b.q.o.
+\subsubsection{Better-quasi-order}\label{subsubsection:bqo}  Prove that some classes of countable  structures  are w.q.o.~ under embeddability may require a strengthening of  that notion, e.g; the notion of \emph{better-quasi-order} (chapter) (see Subsection \ref{subsection:finitelymanyprimes}). The operational definition of b.q.o.~is not intuitive. Since we are not going to  prove properties of   b.q.o.'s, we use  the following  definition,  based on the idea of labelling considered above. Let $Q$ be a quasi-ordered set and $Q^{<\omega_1}$,  the set of maps $f: \alpha \rightarrow Q$, where $\alpha$ is any countable ordinal. If $f$ and $g$ are two such maps, we set $f\leq g$ if there is a one-to-one preserving map $h$ from the domain $\alpha$ into the domain $\beta $ of $g$ such that $f(\gamma)\leq g(h((\gamma))$ for all $\gamma< \alpha$. This relation is  a quasi-order; the quasi-ordered set  $Q$ is a \emph{better-quasi-order} if $Q^{<\omega_1}$ is w.q.o.~ We just recall that   b.q.o.'s are w.q.o.'s.  As  for w.q.o.'s, finite sets and  well-ordered sets are b.q.o.'s, finite unions, finite products, subsets and images of b.q.o.s by order preserving maps are b.q.o.'s. But, contrarily to w.q.o.'s,  if $Q$ is b.q.o., then the set $\mathbf{I} (Q)$ of initial segments of $Q$  is b.q.o.~ (see \cite{fraissetr} for more).  Nash--Williams 1965 \cite{nashwilliams1} p.~700,  asserted  that "one  is inclined to  conjecture  that  most  w.q.o.~ sets which  arise in a reasonably  'natural'  manner  are likely to be b.q.o." It is not known if the answer is positive for hereditary classes of finite graphs. The first classes to consider are probably those which are minimal prime. As we will see later, due to the description, the minimal prime classes of finite graphs are b.q.o.
 
 Instead of labelling ordinals, we may label chains and compare them as above.
 We will need the following result of Laver \cite{laver} (Theorem,  page 90).
 
 \begin{theorem}
-The class of countable chains labelled by a b.q.o. is b.q.o.
+The class of countable chains labelled by a b.q.o.~is b.q.o.
 \end{theorem}
 
 
@@ -259,11 +259,13 @@ To prove the necessary condition we use the following claims.
 \begin{claim}\label{claim1} If $\mathcal{D}$ is an inexhaustible subset of $\Sigma^*$,  then $\downarrow \mathcal{D}$  is inexhaustible.
 \end{claim}
 
-\noindent{\bf Proof of Claim \ref{claim1}.}  Let $u\in \downarrow \mathcal{D}$. There exists $u'\in D$ such that $u$ is a factor of $u'$. We write $u':= u'_1uu'_2$. Since $\mathcal{D}$ is inexhaustible  there exists $w'$ such that $u'w'u'\in D$. Let $w:= u'_2w'u'_1$. The word $uwu$ is a factor of $u'w'u'$ hence is in $\downarrow \mathcal{D}$. \hfill                  $\Box$
+\begin{proof}[{Proof of Claim \ref{claim1}}]  Let $u\in \downarrow \mathcal{D}$. There exists $u'\in D$ such that $u$ is a factor of $u'$. We write $u':= u'_1uu'_2$. Since $\mathcal{D}$ is inexhaustible  there exists $w'$ such that $u'w'u'\in D$. Let $w:= u'_2w'u'_1$. The word $uwu$ is a factor of $u'w'u'$ hence is in $\downarrow \mathcal{D}$.
+\end{proof}
 \begin{claim}\label{claim2}  If $\mathcal{D}$ is   an inexhaustible subset of $\Sigma^*$, then for all $u\in \mathcal{D}$ there is a sequence $u_0, \ldots u_n\ldots $ satisfying   $u_0= u$ , $u_{n+1}:= u_n v_n u_n$, $u_n\in \mathcal{D}$ and $u_{n+1}\in \mathcal{D}$. By construction, the set $E:= \{u_n: n\in \NN\}$ is an  inexhaustible set.
 \end{claim}
 \begin{claim}\label{claim3} If $\mathcal{C}$ is inexhaustible and hereditary, then for all $u\in \mathcal{C}$ there exists an inexhaustible age $\mathcal{A}$  such that $u\in \mathcal{A} \subseteq \mathcal{C}$. \end{claim}
-\noindent {\bf Proof of Claim \ref{claim3}.} We apply Claim \ref{claim2} with $\mathcal D:= \mathcal C$. The set $E$ defined in Claim \ref{claim2} is inexhaustible. The set   $\downarrow E$ is the  age of the word $u_{\infty}$ having the words $u_n$ as prefixes for $n\geq 0$.
+\begin{proof}[{Proof of Claim \ref{claim3}}] We apply Claim \ref{claim2} with $\mathcal D:= \mathcal C$. The set $E$ defined in Claim \ref{claim2} is inexhaustible. The set   $\downarrow E$ is the  age of the word $u_{\infty}$ having the words $u_n$ as prefixes for $n\geq 0$.
+\end{proof}
 
 The sufficient condition is obvious. \end{proof}
 
@@ -284,7 +286,7 @@ $\fac(\mu) =\fac (\nu)=\fac (\nu_{\restriction \NN})=\fac (\nu_{\restriction \NN
 \end{enumerate}
 \end{theorem}
 
-This is a variation of  Proposition 2 in section II-2.3 page 40 of \cite{pouzettr}. For results along this lines, see \cite{beauquier-nivat}.
+This is a variation of  Proposition 2 in section II-2.3 page 40 of \cite{pouzettr}. For results along these lines, see \cite{beauquier-nivat}.
 
 
 
@@ -300,16 +302,16 @@ Let $u$ be a word and  $p$ be a nonnegative integer. The word  $u$ is \emph{peri
 \item $\fac(u)$  is a countable J\'onsson poset.
 \end{enumerate}
 \end{theorem}
-The only nontrivial implication is $(ii)\Rightarrow (iii)$ (see Lemma II-2.5 in \cite{pouzettr} p. 47). See Theorem 5 in \cite{pouzet-zaguia-dmtcs21}.
+The only nontrivial implication is $(ii)\Rightarrow (iii)$ (see Lemma II-2.5 in \cite{pouzettr} p.~47). See Theorem 5 in \cite{pouzet-zaguia-dmtcs21}.
 
-Let $u$ and $v$ be two words.  The word  $v$ is a \emph{prefix} of $u$ if $u=vu'$. This is a \emph{suffix} of $u$ if $u= u''v$. These relations  define two orders on the collection $\Sigma^*$ of finite words, the \emph{prefix} and the \emph{suffix} orders. The prefix order, as well as the suffix order are (ordered) trees (for each $u\in \Sigma^*$, the set of elements below is a chain). A first consequence is that every ideal is a chain. A more significant consequence, is that  if  $\mathcal C$ is an initial segment of $\Sigma^*$ for one of these orders, then $\mathcal C$ is  a  w.q.o. if and only if it is an union of finitely many chains (indeed, if $\mathcal C$ is a w.q.o., then as every w.q.o.  this is a finite union of ideals (see \cite{milner}).  From this we deduce:
+Let $u$ and $v$ be two words.  The word  $v$ is a \emph{prefix} of $u$ if $u=vu'$. This is a \emph{suffix} of $u$ if $u= u''v$. These relations  define two orders on the collection $\Sigma^*$ of finite words, the \emph{prefix} and the \emph{suffix} orders. The prefix order, as well as the suffix order are (ordered) trees (for each $u\in \Sigma^*$, the set of elements below is a chain). A first consequence is that every ideal is a chain. A more significant consequence, is that  if  $\mathcal C$ is an initial segment of $\Sigma^*$ for one of these orders, then $\mathcal C$ is  a  w.q.o.~ if and only if it is an union of finitely many chains (indeed, if $\mathcal C$ is a w.q.o., then as every w.q.o.~  this is a finite union of ideals (see \cite{milner}).  From this we deduce:
 
 
 
 \begin{theorem}\label{thm:ulti-periodic} Let $u$ be a word with domain $\NN$ over a finite alphabet. Then $\fac(u)$ is well-quasi-ordered by the prefix order, respectively, the  suffix order,  if and only if $u$ is ultimately periodic, respectively, periodic.
 \end{theorem}
 
-\begin{proof}Suppose that $\fac(u)$ is w.q.o. by the prefix order.  Then $\fac(u)$ is a finite union of ideals. For each integer $n\in \NN$, the set $\pref_n (u):= \{u_{\restriction [n, m[}: n\leq m\}$ is an ideal. This ideal been included in a finite union of initial segments is included in one of them, and in fact equal. Thus there are only finitely many sets of the form $\pref_n (u)$. If for $n<n'$, $\pref_n(u)=\pref_{n'}(u)$, then the sequences $\pref_n (u)$  and $\pref_{n'} (u)$ give the same word. It follows that  $u$ is ultimately periodic.  If  $\fac(u)$ is w.q.o. by the suffix order, we observe first that $u$ is recurrent. Then we apply Theorem \ref {thm:rec-age-word}: there is a word $w$ on $\ZZ$ such that $\fac(w)= \fac(u)$. With the same argument as above, for $n\in \ZZ$ the set  $\suff_n (w):= \{w_{\restriction [m, n[}: m\leq n\}$  is finite. This ensures that $w$ is periodic. It follows that $u$ is periodic too.  The converses of these implications are obvious. \end{proof}
+\begin{proof}Suppose that $\fac(u)$ is w.q.o.~by the prefix order.  Then $\fac(u)$ is a finite union of ideals. For each integer $n\in \NN$, the set $\pref_n (u):= \{u_{\restriction [n, m[}: n\leq m\}$ is an ideal. This ideal been included in a finite union of initial segments is included in one of them, and in fact equal. Thus there are only finitely many sets of the form $\pref_n (u)$. If for $n<n'$, $\pref_n(u)=\pref_{n'}(u)$, then the sequences $\pref_n (u)$  and $\pref_{n'} (u)$ give the same word. It follows that  $u$ is ultimately periodic.  If  $\fac(u)$ is w.q.o.~ by the suffix order, we observe first that $u$ is recurrent. Then we apply Theorem \ref {thm:rec-age-word}: there is a word $w$ on $\ZZ$ such that $\fac(w)= \fac(u)$. With the same argument as above, for $n\in \ZZ$ the set  $\suff_n (w):= \{w_{\restriction [m, n[}: m\leq n\}$  is finite. This ensures that $w$ is periodic. It follows that $u$ is periodic too.  The converses of these implications are obvious. \end{proof}
 
 Note that if $\fac (u)$ is covered by finitely many chains, then it is b.q.o.
 
@@ -324,17 +326,18 @@ The following result is Proposition 3 in section II-2.6 page 54 of \cite{pouzett
 
 \begin{theorem}\label{thm:periodic-bounds}Let $\mu$ be an infinite  periodic word of period $p>0$. Then the bounds of $\fac(\mu)$ have length at most $p$.
 \end{theorem}
-\begin{proof} The proof is based on the following remark due to Roland Assous. Namely, a word $v$ is periodic, with  period  $p>0$, if and only if every two factors  $w'$ and $w''$ of $v$, both having length $p$, contain the same letters and each of these letters occur the same number of times in $w'$ and $w''$.\\
+\begin{proof} The proof is based on the following remark due to Roland Assous. Namely, a word $v$ is periodic, with  period  $p>0$, if and only if every two factors  $w'$ and $w''$ of $v$, both having length $p$, contain the same letters and each of these letters occur the same number of times in $w'$ and $w''$.
+
 We now prove the theorem. Let $v$ be a finite word of length at least $p+1$ so that each factor of length $p$ is a factor of the word $\mu$.  It follows from   the above remark  that the word $v$ is periodic with period $p$,  hence $v$ is of the form $w\ldots ww'= (wn)w'$ where $w'$ is a prefix of $w$. Since $\mu$ is periodic of period $p$ and $w$ is a factor of $\mu$ we infer that  $w(n+1)$ is  a factor of $\mu$, hence  $v$ is a  factor of $\mu$. Thus $v$ is not a bound of $\fac(\mu)$.
 \end{proof}
 
 
-The following is a consequence of Proposition 6 in II-2.6. page 60 of  \cite{pouzettr}. This result was never published. For completeness we include a  proof (in fact two) here.
+The following is a consequence of Proposition 6 in II-2.6.~page 60 of  \cite{pouzettr}. This result was never published. For completeness we include a  proof (in fact two) here.
 
-\begin{theorem}\label{thm:inf-bound-uniform-seq}Let $\mu$ be a uniformly recurrent and non periodic word. Then $\fac(\mu)$ has infinitely many bounds.
+\begin{theorem}\label{thm:inf-bound-uniform-seq}Let $\mu$ be a uniformly recurrent and nonperiodic word. Then $\fac(\mu)$ has infinitely many bounds.
 \end{theorem}
 \begin{proof} We give two proofs.\\
-1) Let $\mu$ be a uniformly recurrent and non periodic word. Suppose for a contradiction that $\fac(\mu)$ has finitely many bounds and let $m$ be the maximum length  of bounds of $\fac(\mu)$. Let $v\in \fac(\mu)$ of length at least $m$. Since $\mu$ is uniformly recurrent, $\fac(\mu)$ is inexhaustible (Theorem \ref{unif-recurrent}) it contains a word of the form $vwv$. Since the bounds of $\fac(\mu)$ have lengths at most $m$ we infer that $\fac(\mu)$ contains all periodic words of the form $(vw)\ldots (vw)$ and hence contains the set of factors of the infinite periodic word $\mu':=(vw)vw\ldots$. Since $\fac(\mu)$ is J\'onsson (Theorem \ref{unif-recurrent}) and $\fac(\mu')$ is infinite,  $\fac(\mu)=\fac(\mu')$. It follows  that $\mu$ is periodic. A contradiction.\\
+1) Let $\mu$ be a uniformly recurrent and nonperiodic word. Suppose for a contradiction that $\fac(\mu)$ has finitely many bounds and let $m$ be the maximum length  of bounds of $\fac(\mu)$. Let $v\in \fac(\mu)$ of length at least $m$. Since $\mu$ is uniformly recurrent, $\fac(\mu)$ is inexhaustible (Theorem \ref{unif-recurrent}) it contains a word of the form $vwv$. Since the bounds of $\fac(\mu)$ have lengths at most $m$ we infer that $\fac(\mu)$ contains all periodic words of the form $(vw)\ldots (vw)$ and hence contains the set of factors of the infinite periodic word $\mu':=(vw)vw\ldots.$ Since $\fac(\mu)$ is J\'onsson (Theorem \ref{unif-recurrent}) and $\fac(\mu')$ is infinite,  $\fac(\mu)=\fac(\mu')$. It follows  that $\mu$ is periodic. A contradiction.
 
 \noindent 2) Our second  proof is based on the following properties of regular languages.
 
@@ -343,20 +346,20 @@ The following is a consequence of Proposition 6 in II-2.6. page 60 of  \cite{pou
  (ii) If $\mathcal C$ is an infinite regular language it contains $\fac(\mu)$ where $\mu$ is an infinite periodic word.
  \end{claim}
 
-\noindent{\bf Proof of Claim \ref{lem:reg}.}
+\begin{proof}[{Proof of Claim \ref{lem:reg}.}]
 Implication (i) is immediate. Indeed, for every finite word $v$, the set $\uparrow v:=\{w : v\;  \mbox{is a factor of } w\}$ is regular language (in fact $\uparrow v=\Sigma^*v\Sigma^*$, where $\Sigma$ is the alphabet). It follows from Kleene's Theorem that the complement of $\uparrow v$, that is $\mathcal{C}\setminus \uparrow v$ is a regular language. If $\mathcal{C}$ has a finite number of bounds, then
 \[\mathcal{C}=\bigcup \{\Sigma^* \setminus \uparrow v : v \mbox{ bound of } \mathcal{C}\}\]
 is a finite union of regular languages and is therefore regular. \\
-To prove implication (ii) we use the Pumping Lemma for regular languages \cite{Bar-Hillel-Perles-Shamir}. Since $\mathcal{C}$ is a regular language, there are finite words $u,v_1,v_2$ such that for all $n\in \NN$, $v_1u^nv_2\in \mathcal{C}$. Let $\mu:=uuuu\ldots$. Then  $\fac(\mu)\subseteq \mathcal{C}$.
-\hfill $\Box$
+To prove implication (ii) we use the Pumping Lemma for regular languages \cite{Bar-Hillel-Perles-Shamir}. Since $\mathcal{C}$ is a regular language, there are finite words $u,v_1,v_2$ such that for all $n\in \NN$, $v_1u^nv_2\in \mathcal{C}$. Let $\mu:=uuuu\ldots.$ Then  $\fac(\mu)\subseteq \mathcal{C}$.
+\end{proof}
 
-The existence of infinitely many bounds to a non periodic and uniformly recurrent word follows from the Claim \ref{lem:reg}. Indeed, let $\mu$ be a non periodic uniformly recurrent word. Then $\fac(\mu)$ cannot be regular. Otherwise,  it follows from the second part of the Claim that $\fac(\mu)$ contains the set of factor of an infinite periodic word $w$. Since $\mu$ is uniformly recurrent $\fac(\mu)=\fac(w)$ and therefore $\mu$ is periodic, contradicting our assumption. The required conclusion now follows from the first part of the Claim.
+The existence of infinitely many bounds to a nonperiodic and uniformly recurrent word follows from Claim \ref{lem:reg}. Indeed, let $\mu$ be a nonperiodic uniformly recurrent word. Then $\fac(\mu)$ cannot be regular. Otherwise,  it follows from the second part of the claim that $\fac(\mu)$ contains the set of factor of an infinite periodic word $w$. Since $\mu$ is uniformly recurrent $\fac(\mu)=\fac(w)$ and therefore $\mu$ is periodic, contradicting our assumption. The required conclusion now follows from the first part of the claim.
 \end{proof}
 
 
  \section{Minimal prime hereditary classes}\label{section:min-hered-class}
 
- In this section we present the definition and properties of minimal prime hereditary classes of finite binary structures. We introduce  the notion of minimal prime structure and we conclude with the notion of almost chainability.  Results for graphs, given in the subsequent sections, are more specific. Most of the results presented here were included in Chapter 5 of the thesis of the first author \cite{oudrar}.
+ In this section we present the definition and properties of minimal prime hereditary classes of finite binary structures. We introduce  the notion of minimal prime structure and we conclude with the notion of almost chainability.  Results for graphs, given in the subsequent sections, are more specific. Most of the results presented here were included in chapter 5 of the thesis of the first author \cite{oudrar}.
 
 We start  with the  notion of a module.
 
@@ -368,7 +371,7 @@ x\notin A \; \text{and} \; i\in I.$$
 The empty set, the singletons in $V$ and the whole set $V$ are modules and are called \textit{trivial}, (sometimes in the literature, modules  are called \emph{interval},
  \emph{autonomous} or \emph{partitive sets}). If $R$ has no nontrivial module, it is called \emph{prime} or \textit{indecomposable}.
 
-\noindent For example, if $R:=(V,\leq)$ is a chain, its modules  are the ordinary intervals of the chain. If $R:=(V,(\leq,\leq'))$ is a bichain, then $A$ is a  module of $R$ if and only if $A$ is an  interval of $(V,\leq)$ and $(V,\leq')$.
+For example, if $R:=(V,\leq)$ is a chain, its modules  are the ordinary intervals of the chain. If $R:=(V,(\leq,\leq'))$ is a bichain, then $A$ is a  module of $R$ if and only if $A$ is an  interval of $(V,\leq)$ and $(V,\leq')$.
 
 The notion of module  goes back to Fra\"{\i}ss\'e  \cite{fraisse3} and Gallai  \cite{gallai}, see also \cite{fraisse84}. A fundamental decomposition result of a binary structure into modules was obtained by Gallai \cite{gallai} for finite binary relations (see \cite{ehren} for further extensions).
 %
@@ -398,25 +401,21 @@ Let $\mathcal C$ be a hereditary class of $\Omega_{s}$. If $\prim (\mathcal C)$ 
 \end{theorem}
 
 In fact, %Delhomm\'e and
-McKay obtains a  stronger conclusion of  Theorem \ref{thm:delhomme-mckay}. If $\prim(\mathcal C)$ is finite, and $Q$ is a better-quasi-order, then the class of members of ${\mathcal C^{\leq \omega}}$ labelled by $Q$ is better-quasi-ordered (this implication is false if b.q.o. is replaced by w.q.o). In particular, if $Q$ is finite, this class is w.q.o. This case follows from Theorem \ref{thm:delhomme-mckay} above. Indeed, we may view structures labelled by $Q$ as binary structures. In this new class, say $\mathcal D$, modules are unchanged, hence there are only finitely many primes and thus the class  $\mathcal D^{\leq \omega} $ is w.q.o. We will use this observation in the proof of Theorem \ref{thm:noninexhaustible} below.
+McKay obtains a  stronger conclusion of  Theorem \ref{thm:delhomme-mckay}. If $\prim(\mathcal C)$ is finite, and $Q$ is a better-quasi-order, then the class of members of ${\mathcal C^{\leq \omega}}$ labelled by $Q$ is better-quasi-ordered (this implication is false if b.q.o.~is replaced by w.q.o.). In particular, if $Q$ is finite, this class is w.q.o. This case follows from Theorem \ref{thm:delhomme-mckay} above. Indeed, we may view structures labelled by $Q$ as binary structures. In this new class, say $\mathcal D$, modules are unchanged, hence there are only finitely many primes and thus the class  $\mathcal D^{\leq \omega} $ is w.q.o. We will use this observation in the proof of Theorem \ref{thm:noninexhaustible} below.
 
 
 
 
 
-\subsection{Hereditary classes containing infinitely many prime structures}\label{subsection:infinitely-prime}
+\subsection{Hereditary classes containing infinitely many prime struct\-ures}\label{subsection:infinitely-prime}
 
 In this subsection, we report some results included in \cite{oudrar}. We consider hereditary classes containing infinitely many prime structures. We show that each  such a class contains one which is minimal with respect to inclusion.
 
 \begin{definition} A hereditary class $\mathcal C$ of $\Omega_{s}$ is \emph{minimal prime} if it contains infinitely many prime structures, while every  proper  hereditary subclass contains only finitely  many prime structures.
 \end{definition}
-This notion appears in the thesis of the first author \cite{oudrar} (see Theorem 5.12, p. 92, and Theorem 5.15, p. 94 of  \cite{oudrar}).
+This notion appears in the thesis of the first author \cite{oudrar} (see Theorem 5.12, p.~92, and Theorem 5.15, p.~94 of  \cite{oudrar}).
 
-\noindent Minimal prime classes, when ordered by set inclusion, form an antichain.
-
-
-
-We have immediately (cf. Th\'eor\`eme 5.14 p.93 of \cite{oudrar}).
+Minimal prime classes, when ordered by set inclusion, form an antichain. We have immediately (cf. Th\'eor\`eme 5.14 p.~93 of \cite{oudrar}).
 
 \begin{theorem} \label{thm:minimalprime} A hereditary class $\mathcal C$ of $\Omega_s$ is minimal prime if and only if $\prim  (\mathcal C)$
 is a J\'onsson poset that is cofinal in $\mathcal C$.
@@ -494,19 +493,19 @@ With  Lemma \ref{lem:contains minimal} and Theorem \ref{thm:finite-prime} we get
 \begin{theorem} \label{thm:main1} Every  minimal prime hereditary class is the age of some prime structure; furthermore this age is well-quasi-ordered.
 \end{theorem}
 
-\begin{proof}\label{sec:proof-thm:main1}  Let $\mathcal{C}$ be a minimal prime hereditary class. We first prove that it is the age of a prime structure. It follows from Theorem \ref{thm:minimalprime} that $\mathcal{C}=\downarrow D$ where $D$ is J\'{o}nsson. Since $D$ is J\'{o}nsson, it is up-directed. Thus $\mathcal{C}$ is an age. Since $D$ is up-directed and countable,  it contains a cofinal sequence $R_0\leq R_1\leq \ldots <R_n\leq \ldots$. We may define the limit $R$ of these $R_n$. Since the $R_n$'s are prime,  $R$ is prime and $\age(R)=\mathcal{C}$.
+\begin{proof}\label{sec:proof-thm:main1}  Let $\mathcal{C}$ be a minimal prime hereditary class. We first prove that it is the age of a prime structure. It follows from Theorem \ref{thm:minimalprime} that $\mathcal{C}=\downarrow D$ where $D$ is J\'{o}nsson. Since $D$ is J\'{o}nsson, it is up-directed. Thus $\mathcal{C}$ is an age. Since $D$ is up-directed and countable,  it contains a cofinal sequence $R_0\leq R_1\leq \ldots <R_n\leq \ldots.$ We may define the limit $R$ of these $R_n$. Since the $R_n$'s are prime,  $R$ is prime and $\age(R)=\mathcal{C}$.
 
-Next we prove that $\mathcal{C}$ is w.q.o.  Since $D$ is J\'{o}nsson,  it is w.q.o. To prove that $\mathcal{C}$ is w.q.o., let $R\in \mathcal{C}$ and consider $\mathcal{C}\setminus (\uparrow \{R\}$). In order to prove that $\mathcal{C}$ is w.q.o.  it is enough to prove that $\mathcal{C}\setminus (\uparrow \{R\}$)  is w.q.o.  by embeddability. Indeed, an antichain that contains $R$ must be in $\mathcal{C}\setminus (\uparrow \{R\}$). Now to prove that $\mathcal{C}\setminus (\uparrow \{R\}$) is w.q.o.  we note that since $\mathcal{C}\setminus (\uparrow \{R\}$) is a proper hereditary class in $\mathcal{C}$,  it contains only finitely many primes. It follows from Theorem \ref{thm:finite-prime}  that $\mathcal{C}\setminus (\uparrow \{R\})$  is w.q.o. . \end{proof}
+Next we prove that $\mathcal{C}$ is w.q.o.  Since $D$ is J\'{o}nsson,  it is w.q.o. To prove that $\mathcal{C}$ is w.q.o., let $R\in \mathcal{C}$ and consider $\mathcal{C}\setminus (\uparrow \{R\}$). In order to prove that $\mathcal{C}$ is w.q.o.~  it is enough to prove that $\mathcal{C}\setminus (\uparrow \{R\}$)  is w.q.o.~  by embeddability. Indeed, an antichain that contains $R$ must be in $\mathcal{C}\setminus (\uparrow \{R\}$). Now to prove that $\mathcal{C}\setminus (\uparrow \{R\}$) is w.q.o.~  we note that since $\mathcal{C}\setminus (\uparrow \{R\}$) is a proper hereditary class in $\mathcal{C}$,  it contains only finitely many primes. It follows from Theorem \ref{thm:finite-prime}  that $\mathcal{C}\setminus (\uparrow \{R\})$  is w.q.o.\end{proof}
 
-As mentioned in Subsection \ref{subsubsection:bqo},  it is not known if a w.q.o. hereditary class of finite graphs is b.q.o.
+As mentioned in Subsection \ref{subsubsection:bqo},  it is not known if a w.q.o.~ hereditary class of finite graphs is b.q.o.
 
 
 \begin{problem}
 Is every minimal prime hereditary class of finite binary structures b.q.o.?
 \end{problem}
 
-It is known that J\'onsson posets are b.q.o. \cite{pouzettr, carroy-pequignot} but the argument in the proof  of Theorem \ref{thm:main1}  does no give the b.q.o. character of the class $\mathcal C$.
-In the case of graphs, minimal prime hereditary classes  split into two types. Those which are almost multichainable and those which are the ages of some special graphs. The b.q.o. character of these classes can be obtained by an extension of Higman's theorem to b.q.o.
+It is known that J\'onsson posets are b.q.o.~\cite{pouzettr, carroy-pequignot} but the argument in the proof  of Theorem \ref{thm:main1}  does not give the b.q.o.~character of the class $\mathcal C$.
+In the case of graphs, minimal prime hereditary classes  split into two types. Those which are almost multichainable and those which are the ages of some special graphs. The b.q.o.~character of these classes can be obtained by an extension of Higman's theorem to b.q.o.
 We give below an improvement  of Theorem \ref{thm:main1} based on properties  of the  kernel of a relational structure.
 
 
@@ -524,18 +523,18 @@ An age $\mathcal A$ is \emph{inexhaustible},  or has the  \emph{disjoint embeddi
 
 
 The notion of inexhaustibility was introduced by Fra\"{\i}ss\'e in the sixties.
-The  notion of kernel was  introduced in \cite{pouzettr} and studied in several papers \cite{pouzet-minimale}, \cite{pouzet.81}, and \cite{pouzet-impartible} (see Lemme IV-3.1 p. 37), first for structures with finite signature. The general case was considered in \cite{pouzet-sobranisa}.
+The  notion of kernel was  introduced in \cite{pouzettr} and studied in several papers \cite{pouzet-minimale}, \cite{pouzet.81}, and \cite{pouzet-impartible} (see Lemme IV-3.1 p.~37), first for structures with finite signature. The general case was considered in \cite{pouzet-sobranisa}.
 We prove:
 
 \begin{theorem} \label{thm:main2}If $\mathcal C$ is a minimal prime class of binary structures,  then $\mathcal C$ is almost inexhaustible.
 \end{theorem}
 
 
-In order to prove Theorem \ref {thm:main2} we recall two facts below. The first one is in  \cite{pouzet-minimale} see III.1.3, p. 323.%Let $a, b\in V(R)$. Set $a\leq_R b$ if $\age (R_{-a}) \leq \age(R_{-b})$.
+In order to prove Theorem \ref {thm:main2} we recall two facts below. The first one is in  \cite{pouzet-minimale} see III.1.3, p.~323.%Let $a, b\in V(R)$. Set $a\leq_R b$ if $\age (R_{-a}) \leq \age(R_{-b})$.
 
 \begin{lemma}\label{lem:0} An element $a\in V(R)$ belongs to $\ker (R)$ if and only if  there is some finite subset $A$ of $V(R)$ containing all the images of $a$ by  the local automorphisms defined on $A$. \end{lemma}
 
-We extract the second  fact from \cite {pouzettr} Corollaire p.6 in  "Caract\'erisation combinatoire et topologique des \^ages les plus simples". For reader's convenience, we give a proof.
+We extract the second  fact from \cite {pouzettr} Corollaire p.~6 in  "Caract\'erisation combinatoire et topologique des \^ages les plus simples". For reader's convenience, we give a proof.
 
 \begin{lemma}\label{lem:noyau1}Let $R:= (V, (\rho_i)_{i\in I})$ be a relational structure made of finitely many binary relations. If $\age (R)_{1^-}:= \{(S, a): S\in \age \mathcal (R),  a\in V(S) \}$ is well-quasi-ordered,  then $\ker(R)$ is finite.
 \end{lemma}
@@ -546,12 +545,12 @@ We extract the second  fact from \cite {pouzettr} Corollaire p.6 in  "Caract\'er
 Let $\mathcal C$ be a class of finite binary structures $\mathcal S: = (F, (\rho_i)_{i\in I})$ with a finite signature $s$. Denote by $\mathcal C^{+1}$ the class of $S: = (F, (\rho_i)_{i\in I})$ such that there is some $a\in F$ such that $S_{\restriction F\setminus \{a\}}\in \mathcal C$.
 
 
-The following   lemma is Proposition 5.32 p. 105 of \cite{oudrar} and Theorem 4.5 page 20 of \cite{brignal-vatter}. A similar fact, but non explicit, appears in the proof of Theorem 4.24 p.267 of \cite{pouzet.2006}. For the reader's convenience,  we give a proof.
+The following   lemma is Proposition 5.32 p.~105 of \cite{oudrar} and Theorem 4.5 page 20 of \cite{brignal-vatter}. A similar fact, but nonexplicit, appears in the proof of Theorem 4.24 p.~267 of \cite{pouzet.2006}. For the reader's convenience,  we give a proof.
 
 \begin{lemma}\label{lem:extensionwqo1} Let $\mathcal C$ be a hereditary class of binary structures. If the members of $\mathcal C$ are not necessarily finite and  if these members  when labelled  by any better-quasi-order form a  well-quasi-order,  then $\mathcal C^{+1}$ has the same property. If $\mathcal C$ is made of finite structures and is hereditarily well-quasi-ordered,  then $\mathcal C^{+1}$ is hereditarily well-quasi-ordered.  \end{lemma}
 
 \begin{proof}
-Let $I$ be such that each $\mathcal S\in \mathcal C$  is of the form $\mathcal S: = (F, (\rho_i)_{i\in I})$. Let W be a w.q.o. By hypothesis, the set $(2\times 2\times 2)^{I}$  is finite, hence with the equality ordering it is w.q.o.  The direct product $W'$  of $W$ with  $(2\times 2\times 2)^{I}$  is w.q.o.  We code members of $\mathcal C^{+1}$ labelled by $W$ by members of $\mathcal C$ labelled by $W'$. Indeed, for each $\mathcal S: = (F, (\rho_i)_{i\in I})\in \mathcal C^{+1}$ we select $a\in F$ such that $\mathcal S_{\restriction F\setminus \{a\}}\in \mathcal C$ and we label $\mathcal S_{\restriction F\setminus \{a\}}$ by the map $g_a$ defined for $x\in F\setminus \{a\}$ by $g_a(x):=(\rho_i(a,x), \rho_i(x,a), \rho_i(a, a))_{i\in I}$. Now if $f$ is a labelling of $F$  in $W$,  we  associate the labelling $f'$ of $F\setminus \{a\}$  by setting $f':= (f_{\restriction F\setminus \{a\}}, g_a)$. By construction, if $\mathcal S, \mathcal S'\in \mathcal C$, an embedding $h$ from the labelled structure  $\mathcal S_{\restriction F\setminus \{a\}}$ in the  labelled $\mathcal S'_{\restriction F'\setminus \{a'\}}$ will extend to  an embedding of the labelled structure  $\mathcal S$  in the labelled structure $\mathcal S'$ with $a$ mapped to $a'$. The conclusion follows. \end{proof}
+Let $I$ be such that each $\mathcal S\in \mathcal C$  is of the form $\mathcal S: = (F, (\rho_i)_{i\in I})$. Let W be a w.q.o. By hypothesis, the set $(2\times 2\times 2)^{I}$  is finite, hence with the equality ordering it is w.q.o. The direct product $W'$  of $W$ with  $(2\times 2\times 2)^{I}$  is w.q.o. We code members of $\mathcal C^{+1}$ labelled by $W$ by members of $\mathcal C$ labelled by $W'$. Indeed, for each $\mathcal S: = (F, (\rho_i)_{i\in I})\in \mathcal C^{+1}$ we select $a\in F$ such that $\mathcal S_{\restriction F\setminus \{a\}}\in \mathcal C$ and we label $\mathcal S_{\restriction F\setminus \{a\}}$ by the map $g_a$ defined for $x\in F\setminus \{a\}$ by $g_a(x):=(\rho_i(a,x), \rho_i(x,a), \rho_i(a, a))_{i\in I}$. Now if $f$ is a labelling of $F$  in $W$,  we  associate the labelling $f'$ of $F\setminus \{a\}$  by setting $f':= (f_{\restriction F\setminus \{a\}}, g_a)$. By construction, if $\mathcal S, \mathcal S'\in \mathcal C$, an embedding $h$ from the labelled structure  $\mathcal S_{\restriction F\setminus \{a\}}$ in the  labelled $\mathcal S'_{\restriction F'\setminus \{a'\}}$ will extend to  an embedding of the labelled structure  $\mathcal S$  in the labelled structure $\mathcal S'$ with $a$ mapped to $a'$. The conclusion follows. \end{proof}
 
 
 
@@ -564,9 +563,9 @@ As a consequence we obtain:
 If $a\not \in \ker (R)$, there is nothing to prove. If $a\in \ker ( R)$, we set $\mathcal C:= \age( R_{\restriction V\setminus \{a\}})$. We observe that $\age (R) \subseteq \mathcal C^{+1}$ and we apply Lemma \ref{lem:extensionwqo1}.
 \end{proof}
 
-
-\noindent{\bf Proof of Theorem \ref {thm:main2}.}
-Let $\mathcal C$ be a minimal prime class and  $R$ such that $\age (R)=\mathcal C$. Suppose that $\ker (R)$ is nonempty. Let $a\in \ker (R)$. Then $\age(R_{\restriction V\setminus \{a\}})\not = \age (R)= \mathcal C$. Since $\mathcal C$ is minimal prime, $\age(R_{\restriction V\setminus \{a\}})$ contains only finitely many primes. Theorem \ref{thm:finite-prime} asserts that $\age (R_{\restriction V\setminus \{a\}})$ is hereditarily w.q.o. Corollary \ref{cor:extensionwqo} asserts that $\age(R)$ is hereditarily w.q.o. Lemma \ref{lem:noyau1}  asserts that $\ker (R)$ is finite. With that the proof is complete. \hfill $\Box$
+\begin{proof}[{Proof of Theorem \ref {thm:main2}.}]
+Let $\mathcal C$ be a minimal prime class and  $R$ such that $\age (R)=\mathcal C$. Suppose that $\ker (R)$ is nonempty. Let $a\in \ker (R)$. Then $\age(R_{\restriction V\setminus \{a\}})\not = \age (R)= \mathcal C$. Since $\mathcal C$ is minimal prime, $\age(R_{\restriction V\setminus \{a\}})$ contains only finitely many primes. Theorem \ref{thm:finite-prime} asserts that $\age (R_{\restriction V\setminus \{a\}})$ is hereditarily w.q.o.~Corollary \ref{cor:extensionwqo} asserts that $\age(R)$ is hereditarily w.q.o. Lemma \ref{lem:noyau1}  asserts that $\ker (R)$ is finite. With that the proof is complete.
+\end{proof}
 
 
 
@@ -579,7 +578,7 @@ Since each hereditary well-quasi-ordered  class has finitely many bounds (Theore
 \end{corollary}
 
 \begin{problem}
-\begin{enumerate}[$(1)$]
+\begin{enumerate}[(1)]\itemsep0.2em
 \item Is it true that $\vert \ker(\mathcal{R})\vert \leq 2$ if  $\age (R)$ is minimal prime?
 \item Is the number of exhaustible minimal prime ages finite?
 \end{enumerate}
@@ -608,15 +607,14 @@ If $\mathcal C$ is minimal prime and  exhaustible, then $\mathcal C^{\leq \omega
 \end{proof}
 
 
-The following lemma is Lemma 5.37 p. 102 of \cite{oudrar}.
+The following lemma is Lemma 5.37 p.~102 of \cite{oudrar}.
 
 \begin{lemma}\label{lem:well-founded-prime} Let $\mathcal C$ be a hereditary class of $\Omega_{s}$. If $\mathcal C^{\leq \omega}$ is well founded, then every prime member of  $\mathcal C^{\leq \omega}$, if any, embeds  a minimal one.
 \end{lemma}
 
-\noindent{\bf Proof of Theorem \ref{thm:noninexhaustible}.} Let $R$ be a prime structure with $\age (R)=\mathcal C$. According to Lemma \ref{lem:well-founded},
+\begin{proof}[{Proof of Theorem~\ref{thm:noninexhaustible}.}] Let $R$ be a prime structure with $\age (R)=\mathcal C$. According to Lemma \ref{lem:well-founded},
  $\mathcal C^{\leq \omega} $ is well-quasi-ordered.  According to Lemma \ref{lem:well-founded-prime},  $R$   embeds  a minimal prime member.
-
-\hfill $\Box$
+\end{proof}
 
 \subsection{Primality and almost multichainability}
 A relational structure $R$ is \emph{almost multichainable} if its domain $V$ is the disjoint union of a finite set $F$ and a set  $L\times K$ where  $K$ is a  finite set, for which there is a linear order $\leq$ on $L$, satisfying  the following condition:
@@ -627,7 +625,7 @@ The notion of almost multichainability was introduced in \cite{pouzettr} (see \c
 the notion of almost chainability introduced by Fra\"{\i}ss\'e. The use of this notion in relation with the notion of primality is illustrated in several papers, notably \cite{boudabbous-pouzet-2010}, \cite{pouzet-sikaddour-zaguia-2005}.
 
 
-We recall $1.$  of Theorem 4.19 p.265 of \cite{pouzet.2006}.
+We recall $1.~$ of Theorem 4.19, p.~265 of \cite{pouzet.2006}.
 
 \begin{proposition}\label{multichainablewqo}The age of an almost multichainable structure  is hereditarily well-quasi-ordered.
 \end{proposition}
@@ -636,7 +634,7 @@ We recall $1.$  of Theorem 4.19 p.265 of \cite{pouzet.2006}.
 
  More is true:  the age of  every  almost multichainable structure  is hereditarily b.q.o. In fact:
 
-\begin{proposition}\label{multichainablebqo}If $\mathcal C$ is the age of a almost multichainable structure,  then the collection  $\mathcal C^{\leq\omega}$ of countable structures whose ages are included in $\mathcal C$ is b.q.o. and is in fact hereditary b.q.o. \end{proposition}
+\begin{proposition}\label{multichainablebqo}If $\mathcal C$ is the age of a almost multichainable structure,  then the collection  $\mathcal C^{\leq\omega}$ of countable structures whose ages are included in $\mathcal C$ is b.q.o.~and is in fact hereditary b.q.o.\end{proposition}
 
 For a complete proof,  see \cite{pouzet-zaguia-wqo-2022}. For the reader's convenience,  we give a hint.  The proof of Proposition \ref{multichainablewqo} given in \cite {pouzet.2006}
  consists to interpret members of the age by words over a finite alphabet and apply Higman's Theorem on words. Here, using the same alphabet, we interpret the countable structures whose ages are included in $\mathcal C$ by countable chains labelled by this alphabet. Since the alphabet is b.q.o.,  Laver's Theorem implies that this collection of labelled chains is b.q.o. Now, if we label these labelled chains by a b.q.o.,  an other application of Laver's Theorem  yields that the resulting class is b.q.o.
@@ -652,13 +650,13 @@ If the signature is bounded, the cardinality of bounds of the age of an almost m
 Applying Lemma \ref {lem:well-founded-prime} and Proposition \ref {multichainablebqo}, we have:
 
 \begin{theorem}\label{thm:multichain}
-If a relational structure $R$ is almost multichainable,  then   $\age(R)$ is hereditarily well-quasi-ordered.  Hence, it has finitely many bounds.  Every prime $R'$ with the same age (if any) contains a minimal prime structure.
+If a relational structure $R$ is almost multichainable,  then   $\age(R)$ is hereditarily well-quasi-ordered.  Hence, it has finitely many bo\-unds.  Every prime $R'$ with the same age (if any) contains a minimal prime structure.
 \end{theorem}
 
 \begin{problem} If a minimal prime age is $2^{-}$-well-quasi-ordered,  is it the age of an almost multichainable binary relational structure?
 \end{problem}
 
-The answer is positive for graphs. Indeed, the minimal prime ages which are not ages of multichainable graphs are ages of some special graphs, the $G_{\mu}$'s, their ages are not $2^-$-w.q.o.  Some are $1^-$-w.q.o. (when $\mu$ is periodic). For more, see Remark \ref{rem:nonw.q.o.} and Theorem \ref{thm:bqoversuswqo}.
+The answer is positive for graphs. Indeed, the minimal prime ages which are not ages of multichainable graphs are ages of some special graphs, the $G_{\mu}$'s, their ages are not $2^-$-w.q.o.  Some are $1^-$-w.q.o.~ (when $\mu$ is periodic). For more, see Remark \ref{rem:nonw.q.o.} and Theorem \ref{thm:bqoversuswqo}.
 
 
 \section{Minimal prime ages of graphs}\label{section:minimalprimesgraphs}
@@ -684,7 +682,7 @@ $\{b_1,\ldots,b_n\}$ is a clique (a graph is a split graph if its vertices can b
 
 \item Let $H'_{n,I}$ be the graph obtained from $H'_n$ by adding a new vertex adjacent to $a_1,\ldots,a_n$ (and no others). Let $H^*_n$  be the graph obtained from $H'_n$  by adding a new vertex adjacent to $a_1$ (and no others).
 
-\item \emph{The thin spider with $n$ legs} is a graph with $2n$ vertices $a_1,\ldots,a_n$, $b_1\ldots,b_n$ such that $\{a_1\ldots,a_n\}$ is an independent set and $\{b_1,\ldots,b_n\}$ is a clique, and $a_i$ is adjacent to $b_j$ if and only if $i=j$. The \emph{thick spider  with $n$ legs} is the complement of the thin spider with $n$ legs. In particular, it is a graph with $2n$ vertices $a_1\ldots,a_n$, $b_1,\ldots,b_n$ such that $\{a_1\ldots,a_n\}$ is an independent set $\{b_1,\ldots,b_n\}$ is a clique, and $a_i$ is adjacent to $b_j$ if and only if $i\not =j$. A \emph{spider} is a thin spider or a thick spider. In Item (4) of Theorem \ref{thm:malliaris} we consider the extension of this notion to infinite sets.
+\item \emph{The thin spider with $n$ legs} is a graph with $2n$ vertices $a_1,\ldots,a_n$, $b_1\ldots,b_n$ such that $\{a_1\ldots,a_n\}$ is an independent set and $\{b_1,\ldots,b_n\}$ is a clique, and $a_i$ is adjacent to $b_j$ if and only if $i=j$. The \emph{thick spider  with $n$ legs} is the complement of the thin spider with $n$ legs. In particular, it is a graph with $2n$ vertices $a_1\ldots,a_n$, $b_1,\ldots,b_n$ such that $\{a_1\ldots,a_n\}$ is an independent set $\{b_1,\ldots,b_n\}$ is a clique, and $a_i$ is adjacent to $b_j$ if and only if $i\not =j$. A \emph{spider} is a thin spider or a thick spider. In item (4) of Theorem \ref{thm:malliaris} we consider the extension of this notion to infinite sets.
 
 \item A sequence of distinct vertices $v_0,\ldots,v_m$ in a graph $G$ is called a \emph{chain from a set $I \subseteq V ( G )$ to
 $v_m$} if $m\geq 2$ is an integer, $v_0,v_1\in I$, $v_2,\ldots,v_m \not \in I$ , and for all $i>0$, $v_{i-1}$ is either the unique
@@ -701,7 +699,7 @@ neighbor or the unique nonneighbor of $v_i$ in $\{v_0,\ldots,v_{i-1}\}$. The len
 \end{figure}
 
 
-The following is due to Chudnovsky et al \cite{chudnovsky}:
+The following is due to Chudnovsky et al.~\cite{chudnovsky}:
 
 \begin{theorem}[Theorem 1.2 of \cite{chudnovsky}]\label{thm:chudnovsky}
 For every integer $n\geq 3$ there is $N$ such that every prime graph
@@ -734,7 +732,7 @@ subgraph.
    \end{enumerate}
 \end{theorem}
 
-The graphs mentioned in the last three items and some infinite versions of the graphs in Item 1 were considered in \cite{pouzet-zaguia2009}. In addition, the following characterization of unavoidable infinite prime graphs without infinite clique (or infinite independent set) was given.
+The graphs mentioned in the last three items and some infinite versions of the graphs in item 1 were considered in \cite{pouzet-zaguia2009}. In addition, the following characterization of unavoidable infinite prime graphs without infinite clique (or infinite independent set) was given.
 
 \begin{theorem}[Theorem 2 of \cite{pouzet-zaguia2009}]\label{thm:pouzet-zaguia}
 An infinite prime graph which does not contain an infinite clique embeds one of the following:
@@ -755,7 +753,7 @@ Let $\mathcal M$ be the graphs $G_0, G_1, G_3, G_4$, $G_5$ and $G_6$ depicted in
 
 \begin{figure}[h]
 \begin{center}
-\leavevmode \epsfxsize=5in \epsfbox{min-ages-1}
+\leavevmode \epsfxsize=4.5in \epsfbox{min-ages-1}
 \end{center}
 \caption{The graphs listed in  Theorem \ref{thm:pouzet-zaguia}}
 \label{fig:list-graph-min-1}
@@ -763,7 +761,7 @@ Let $\mathcal M$ be the graphs $G_0, G_1, G_3, G_4$, $G_5$ and $G_6$ depicted in
 
 \begin{figure}[h]
 \begin{center}
-\leavevmode \epsfxsize=5in \epsfbox{min-prime-liste2}
+\leavevmode \epsfxsize=4.5in \epsfbox{min-prime-liste2}
 \end{center}
 \caption{Prime graphs with large independent sets and large cliques}
 \label{fig:list-graph-min-2}
@@ -777,7 +775,7 @@ Let $\mathcal M$ be the graphs $G_0, G_1, G_3, G_4$, $G_5$ and $G_6$ depicted in
 \begin{proof}
 
 An inspection of the six members of $\mathcal M$ shows that $G_0$, $G_1$ and $G_4$ are multichainable with an empty kernel, the three others are almost multichainable with a one-element kernel, in the case of $G_3$ and $G_5$, and a two-element kernel in the case of $G_6$. This gives three exhaustible ages; with the ages of their complements added (and since $G_5$ and $\overline G_5$ have the same age) this gives five exhaustible ages. The fact that these graphs are minimal prime is given in \cite {pouzet-zaguia2009}.
-The second part of the theorem, notably the   fact that the ages are distinct and minimal prime  is detailed in Chapter 6 page 109 of the first author's thesis \cite{oudrar}.
+The second part of the theorem, notably the   fact that the ages are distinct and minimal prime  is detailed in chapter 6 page 109 of the first author's thesis \cite{oudrar}.
 \end{proof}
 
 The only prime graphs occurring in Theorems \ref{thm:chudnovsky} and \ref{thm:malliaris} and not in Theorem \ref {thm:almostmultigraphs} are chains. Chains can be represented  by   words on the alphabet $\{0,1\}$. They will give rise to uncountably many minimal prime ages. We study these graphs and their ages in the next subsection.
@@ -800,7 +798,7 @@ For instance, if $\mu$ is the word defined on $\NN$ by setting $\mu_i=1$ for all
 
 \begin{figure}[h]
 \begin{center}
-\leavevmode \epsfxsize=5in \epsfbox{gmu-three}
+\leavevmode \epsfxsize=4.5in \epsfbox{gmu-three}
 \end{center}
 \caption{$0$-$1$ words of length two and their corresponding graphs.} \label{fig:gmu-three}
 \end{figure}
@@ -824,12 +822,16 @@ If $I$ is an interval of $\NN$ and $\mu:=(\mu_{i})_{i\in I}$ is a $0$-$1$ sequen
 \caption{$0$-$1$ graphs nonrealizable by a sequence on $\ZZ$.} \label{fig:gmu-nonrealizable}
 \end{figure}
 
-\begin{remark} Given a $0$-$1$ graph defined on $\NN\cup \{-1\}$ or on $\NN^*$ there does not exist necessarily a $0$-$1$ graph on $\ZZ$ with the same age.\\
-\emph{Indeed,
+\begin{remark} Given a $0$-$1$ graph defined on $\NN\cup \{-1\}$ or on $\NN^*$ there does not exist necessarily a $0$-$1$ graph on $\ZZ$ with the same age.
+
+Indeed,
 $(a)$ Let $\mu:=100111\ldots$ be an infinite word on $\NN$ (the corresponding graph is depicted in (a) of  Figure $\ref{fig:gmu-nonrealizable}$). There does not exist a word $\mu'$ on $\NN^*$ or $\ZZ$ such that $\age(G_\mu)=\age(G_{\mu'})$. \\
-$(b)$ Let $\nu:=\ldots 11100$ be an infinite word on $\NN^*$ (the corresponding graph is depicted in (b) of  Figure $\ref{fig:gmu-nonrealizable}$). There does not exist a word $\nu'$ on $\NN$ or $\ZZ$ such that $\age(G_\nu)=\age(G_{\nu'})$.\\
-\emph{Proof of (a):} Every vertex of the graph $G_\mu$ has finite degree. Suppose for a contradiction that there exists a word $\mu'$ on $\NN^*$ or $\ZZ$ such that $\age(G_\mu)=\age(G_{\mu'})$. Then there exists $i \in \ZZ$ such that $\mu'(i)=0$ because otherwise $G_{\mu'}$ would be a path and hence $\age(G_\mu)\neq \age(G_{\mu'})$. But then the vertex $i$ of $G_{\mu'}$ would have infinite degree which is impossible since every vertex of the graph $G_\mu$ has finite degree. $\hfill$ $\blacksquare$\\
-\emph{Proof of (b):} The graph $G_\nu$ has two vertices of infinite degree. Suppose for a contradiction that there exists a word $\nu'$ on $\NN$ or $\ZZ$ such that $\age(G_\nu)=\age(G_{\nu'})$. If $\nu'$ is a word on $\NN$, then $\nu'$ must take the value $0$ on an infinite subset $I$ of $\NN$ because otherwise every vertex of $G_{\nu'}$ would have finite degree which is impossible since $\age(G_\nu)=\age(G_{\nu'})$. Let $I'\subseteq I$ be an infinite set of nonconsecutive integers. Then $G_{\nu'}$ induces an infinite clique on $I'$. This is not possible since the only cliques of $G_\nu$ have cardinality $3$}. If $\nu'$ is a word on $\ZZ$, then, if it takes the value $0$ finitely many times, it must have $u=0111$ as a factor. Let $J$ be a set of four consecutive integers $j_1<j_2<j_3<j_4$ such that ${\nu'}_{\restriction_J}=u$ and $J'=\{i,j\}$ with $j=i+1<j_1$ and ${\nu'}_{\restriction_{J'}}=11$. Then $G_{\nu'}$ induces on $J'\cup J$ a subgraph which doesn't belong to $\age(G_\mu)$. And if $\nu'$ takes the value $0$ infinitely many times, we have the same conclusion as for the word on $\NN$.    $\hfill$ $\blacksquare$
+\noindent $(b)$ Let $\nu:=\ldots 11100$ be an infinite word on $\NN^*$ (the corresponding graph is depicted in (b) of  Figure $\ref{fig:gmu-nonrealizable}$). There does not exist a word $\nu'$ on $\NN$ or $\ZZ$ such that $\age(G_\nu)=\age(G_{\nu'})$.
+\begin{proof}[Proof of (a)]
+  Every vertex of the graph $G_\mu$ has finite degree. Suppose for a contradiction that there exists a word $\mu'$ on $\NN^*$ or $\ZZ$ such that $\age(G_\mu)=\age(G_{\mu'})$. Then there exists $i \in \ZZ$ such that $\mu'(i)=0$ because otherwise $G_{\mu'}$ would be a path and hence $\age(G_\mu)\neq \age(G_{\mu'})$. But then the vertex $i$ of $G_{\mu'}$ would have infinite degree which is impossible since every vertex of the graph $G_\mu$ has finite degree.
+\end{proof}
+\begin{proof}[Proof of (b)]The graph $G_\nu$ has two vertices of infinite degree. Suppose for a contradiction that there exists a word $\nu'$ on $\NN$ or $\ZZ$ such that $\age(G_\nu)=\age(G_{\nu'})$. If $\nu'$ is a word on $\NN$, then $\nu'$ must take the value $0$ on an infinite subset $I$ of $\NN$ because otherwise every vertex of $G_{\nu'}$ would have finite degree which is impossible since $\age(G_\nu)=\age(G_{\nu'})$. Let $I'\subseteq I$ be an infinite set of nonconsecutive integers. Then $G_{\nu'}$ induces an infinite clique on $I'$. This is not possible since the only cliques of $G_\nu$ have cardinality $3$}. If $\nu'$ is a word on $\ZZ$, then, if it takes the value $0$ finitely many times, it must have $u=0111$ as a factor. Let $J$ be a set of four consecutive integers $j_1<j_2<j_3<j_4$ such that ${\nu'}_{\restriction_J}=u$ and $J'=\{i,j\}$ with $j=i+1<j_1$ and ${\nu'}_{\restriction_{J'}}=11$. Then $G_{\nu'}$ induces on $J'\cup J$ a subgraph which doesn't belong to $\age(G_\mu)$. And if $\nu'$ takes the value $0$ infinitely many times, we have the same conclusion as for the word on $\NN$.
+\end{proof}
 \end{remark}
 
 \begin{remark} Given a word $\nu$ we associate the graph $G^{\nu}$ whose vertex set $V(G^\nu)$ is $\{-n+1, \ldots,  0,1\}$  if  the domain of $\nu$ is $\{-n+1, \ldots,  0\}$, $\NN$ or $\ZZ$ if the domain of $\nu$  is $\NN$ or $\ZZ$ respectively, and $\NN^{*}\cup \{1\}$ if the domain of $\nu$ is $\NN^{*}$. For two vertices $i,j$ with $i<j$ we let $\{i,j\}$ be an edge of $G^{\nu}$ if and only if
@@ -843,14 +845,14 @@ If $\nu$ is of domain $\{0, \ldots,  n-1\}$, $\NN$, $\NN^*$ or $\ZZ$ define $\nu
 \begin{remark}\label{remark:union-clique-inde}
 For every infinite word $\mu$  the graph $G_\mu$ is the union of at most two infinite cliques and at most two infinite independent sets.
 
-\emph{To see that, let $\mu$ be a $0$-$1$ sequence on an infinite interval $J$ of $\ZZ$.
+To see that, let $\mu$ be a $0$-$1$ sequence on an infinite interval $J$ of $\ZZ$.
 \begin{enumerate}[$(1)$]
   \item  If $\mu$ takes the value $0$ (resp. the value $1$) finitely many times, then there exists a finite interval $K$ of $J$, which contains all the integers for which $\mu$ takes the value $0$ (resp. $\mu$ takes the value $1$), such that ${G_\mu}{\restriction_{J\setminus K}}$ has at most two connected components each one being an infinite path (resp. ${G_\mu}{\restriction_{J\setminus K}}$ is the complement of a graph which is a union of at most two infinite paths). %or the complement of an infinite path.
  \item If $\mu$ takes the values $0$ and $1$ infinitely many times, let $J_0:=\{j\in J : \mu(j)=0\}$ and $J_1:=\{j\in J : \mu(j)=1\}$. If there are no consecutive integers in $J_0$ (resp. in $J_1$), then the graph $G_{\mu}$ induces an infinite clique on $J_0$ (resp. an infinite independent set on $J_1$). Otherwise the set $J_0$ (resp. $J_1$) can be partitioned into two sets. Indeed, the sets $J_0$ and $J_1$, being infinite, they can be relabelled with integers (of $\NN$ or $\NN^{\ast}$ depending on whether $J$ is a final segment or an initial segment of $\ZZ$) and we can set $J_0:=\{j_k : k\in L\}$ (resp. $J_1:=\{{j'}_k : k\in L\}$) where $L$ is $\NN$ or $\NN^{\ast}$. Let $C_0 : =\{j_{2k} : k\in L\}$ and $C_1:=J_0\setminus C_0$ (resp. $I_0:=\{{j'}_{2k}:k\in L\}$ and $I_1:=J_1\setminus I_0$).
-%The sets For $i\in \{0,1\}$ let $C_i:=\{\min(J_0)+i+2k : k\in \NN\}$. Note that it is possible for $C_0$ or $C_1$ to be empty, for an example consider the periodic sequence $\mu:=011011\ldots$.
-Then $\{C_0,C_1\}$ is a partition of $J_0$ and $G_\mu$ induces a clique on $C_0$ and on $C_1$ (resp. $\{I_0,I_1\}$ is a partition of $J_1$ and $G_\mu$ induces an independent set on $I_0$ and on $I_1$). For an example consider the periodic sequence $\mu:=011011\ldots$. Then $G_\mu$ induces an infinite clique on $J_0$ and an infinite independent set on $I_0$ and on $I_1$. If we consider the periodic sequence
+%The sets For $i\in \{0,1\}$ let $C_i:=\{\min(J_0)+i+2k : k\in \NN\}$. Note that it is possible for $C_0$ or $C_1$ to be empty, for an example consider the periodic sequence $\mu:=011011\ldots.$
+Then $\{C_0,C_1\}$ is a partition of $J_0$ and $G_\mu$ induces a clique on $C_0$ and on $C_1$ (resp. $\{I_0,I_1\}$ is a partition of $J_1$ and $G_\mu$ induces an independent set on $I_0$ and on $I_1$). For an example consider the periodic sequence $\mu:=011011\ldots.$ Then $G_\mu$ induces an infinite clique on $J_0$ and an infinite independent set on $I_0$ and on $I_1$. If we consider the periodic sequence
  $\mu:=100100\ldots$, then $G_\mu$ induces an independent set on $J_1$ and a clique on $C_0$ and on $C_1$. %Then $\{I_0,I_1\}$ is a partition of $J_1$ and $G_\mu$ induces an independent set on $I_0$ and on $I_1$.
-\end{enumerate}}
+\end{enumerate}
 \end{remark}
 
 
@@ -860,7 +862,7 @@ Here is our first result.
 \begin{theorem}\label{thm:permutation-graph}For every $0$-$1$ word $\mu$ the age  $\age(G_\mu)$ consists of permutation graphs.
 \end{theorem}
 
-The proof of Theorem \ref{thm:permutation-graph} is given in Section \ref{sec:proof-thm:permutation-graph}. It follows from the  Compactness Theorem of First Order Logic and Lemma \ref{lem:one-extension}. It was brought to us by  Brignall \cite{brignall:private} that  chains are  the same objects as  \emph{pin sequences} (see \cite {brignall:thesis} Subsection 2.6. p.41).
+The proof of Theorem \ref{thm:permutation-graph} is given in Section \ref{sec:proof-thm:permutation-graph}. It follows from the  Compactness Theorem of First Order Logic and Lemma \ref{lem:one-extension}. It was brought to us by  Brignall \cite{brignall:private} that  chains are  the same objects as  \emph{pin sequences} (see \cite {brignall:thesis} Subsection 2.6.~p.~41).
 
 
 The next result is about the number of hereditary classes  of  finite permutation graphs.
@@ -880,7 +882,7 @@ Using this result and the fact that  there are $2^{\aleph_0}$ $0$-$1$ recurrent 
 \begin{corollary}\label{thm:cont-ages} There are $2^{\aleph_0}$ ages of permutation graphs.
 \end{corollary}
 
-The ages we obtain in Corollary \ref{thm:cont-ages} are not necessarily well-quasi-ordered. To obtain well-quasi-ordered ages,  we consider graphs associated to uniformly recurrent sequences.
+The ages we obtain in Corollary \ref{thm:cont-ages} are not necessarily well-quasi-ord\-ered. To obtain well-quasi-ordered ages,  we consider graphs associated to uniformly recurrent sequences.
 
 \begin{theorem}\label{thm:uniformly-ages}Let $\mu$ be a $0$-$1$ sequence on an infinite interval of $\ZZ$. The following propositions are equivalent.
 \begin{enumerate}[$(i)$]
@@ -893,7 +895,7 @@ The ages we obtain in Corollary \ref{thm:cont-ages} are not necessarily well-qua
 The proofs of Theorems \ref {thm:recurrent-word} and \ref {thm:uniformly-ages} are given in Sections \ref{sec:proof-thm:recurrent-word} and \ref{sec:proof-thm:uniformly-ages}.\\
 
 
-As it is well known,  there are $2^{\aleph_0}$ uniformly recurrent words with distinct sets of factors (e.g. Sturmian words with different slopes, see Chapter 6 of  \cite{pytheas}). With Theorem  \ref{thm:recurrent-word} we get:
+As it is well known,  there are $2^{\aleph_0}$ uniformly recurrent words with distinct sets of factors (e.g. Sturmian words with different slopes, see chapter 6 of  \cite{pytheas}). With Theorem  \ref{thm:recurrent-word} we get:
 
 
 \begin{corollary}\label{thm:minprimeages} There are $2^{\aleph_0}$ ages of permutation graphs which are minimal prime.
@@ -907,22 +909,22 @@ Theorem \ref{thm:main1} asserts that minimal prime ages are well-quasi-ordered. 
 Does every uncountable set of ages of permutation graphs, when ordered by set inclusion, contain an uncountable antichain of ages?
 \end{problem}
 
-When $\mu$ is uniformly recurrent,  the age $\age (G_{\mu})$ is w.q.o. since it is minimal prime. In fact:
+When $\mu$ is uniformly recurrent,  the age $\age (G_{\mu})$ is w.q.o.~ since it is minimal prime. In fact:
 
 \begin{theorem}
 If $\mu$ is a uniformly recurrent word,  then  $\age(G_{\mu}) $ is better-quasi-ordered.
 \end{theorem}
 
-\begin{proof}Let $\mu$ is a uniformly recurrent word. Then $\fac(\mu)$ is J\'onsson and hence is b.q.o.  (see \cite {pouzettr, carroy-pequignot}). From the extension of Higman's Theorem  to b.q.o, the set $(\fac(\mu))^*$ of finite sequences of members of $\fac(\mu)$, once equipped with Higman's ordering of finite sequences,  is b.q.o. If  $s:= (u_0, \ldots, u_k)\in (\fac(\mu))^*$, we  may represent it by  a sequence $u'_0, \ldots, u'_k$ of factors of $\mu$ in such a way that $u'_i $ is before $u'_{i+1}$ and not contiguous to it. The graph induced by $G_{\mu}$ on this union of factors does not depend of the representation. Denote it by $G(s)$. Observe that the map which associate to each $s$ the graph $G(s)$ is order preserving. It follows that its image is b.q. o. Then observe that this image is $\age (G_{\mu})$.  The required result follows.
+\begin{proof}Let $\mu$ is a uniformly recurrent word. Then $\fac(\mu)$ is J\'onsson and hence is b.q.o.~ (see \cite {pouzettr, carroy-pequignot}). From the extension of Higman's Theorem  to chapter, the set $(\fac(\mu))^*$ of finite sequences of members of $\fac(\mu)$, once equipped with Higman's ordering of finite sequences,  is b.q.o. If  $s:= (u_0, \ldots, u_k)\in (\fac(\mu))^*$, we  may represent it by  a sequence $u'_0, \ldots, u'_k$ of factors of $\mu$ in such a way that $u'_i $ is before $u'_{i+1}$ and not contiguous to it. The graph induced by $G_{\mu}$ on this union of factors does not depend of the representation. Denote it by $G(s)$. Observe that the map which associate to each $s$ the graph $G(s)$ is order preserving. It follows that its image is b.q. o. Then observe that this image is $\age (G_{\mu})$.  The required result follows.
 \end{proof}
 
 \begin{remark}\label{rem:nonw.q.o.}
-\emph{If $\mu$ is an infinite word, then $\age( G_{\mu})$ is not $2^{-}$-w.q.o. To see that, consider  the labelled  sequence $(G_n, -1, n)$ where $G_n:= {G_{\mu}}{\restriction_{\{ -1, \ldots,  n\}}}$. This is an antichain.  Suppose for a contradiction that the labelled graph $(G_n, -1, n)$  embeds in the labelled graph $(G_{n'}, -1, n')$. Then the labelled graph $(G_n, n)$ embeds in the labelled graph  $(G_{n'}, n')$. Since  $n-1$ is the unique neighbour or nonneighbour of $n$ in  $G_n$ we infer that   $n-1$ is mapped to the  unique neighbour or nonneighbour of $n'$ in  $G_{n'}$. Hence, the labelled graphs obtained by deleting $n$ and $n'$ and labelling  $n-1$ and $n'-1$ embed in each other. Since $-1$ must be mapped on $-1$, this yields a contradiction.}
+If $\mu$ is an infinite word, then $\age( G_{\mu})$ is not $2^{-}$-w.q.o.~ To see that, consider  the labelled  sequence $(G_n, -1, n)$ where $G_n:= {G_{\mu}}{\restriction_{\{ -1, \ldots,  n\}}}$. This is an antichain.  Suppose for a contradiction that the labelled graph $(G_n, -1, n)$  embeds in the labelled graph $(G_{n'}, -1, n')$. Then the labelled graph $(G_n, n)$ embeds in the labelled graph  $(G_{n'}, n')$. Since  $n-1$ is the unique neighbour or nonneighbour of $n$ in  $G_n$ we infer that   $n-1$ is mapped to the  unique neighbour or nonneighbour of $n'$ in  $G_{n'}$. Hence, the labelled graphs obtained by deleting $n$ and $n'$ and labelling  $n-1$ and $n'-1$ embed in each other. Since $-1$ must be mapped on $-1$, this yields a contradiction.
 \end{remark}
 
 \begin{remark}
- \emph{If $\mu$ is not eventually periodic, then the class $\age(G_{\mu})^{\leq \omega}$ of countable $G$ such that $\age (G) \subseteq \age (G_{\mu})$ is not well founded.
-Indeed, the sequence of $G_n:=(G_{\mu_ \restriction  [n, \rightarrow[})$, $n\in \NN$,  is strictly decreasing. This simple fact is a reason for introducing  uniformly recurrent sequences in the theory of relations}.
+ If $\mu$ is not eventually periodic, then the class $\age(G_{\mu})^{\leq \omega}$ of countable $G$ such that $\age (G) \subseteq \age (G_{\mu})$ is not well founded.
+Indeed, the sequence of $G_n:=(G_{\mu_ \restriction  [n, \rightarrow[})$, $n\in \NN$,  is strictly decreasing. This simple fact is a reason for introducing  uniformly recurrent sequences in the theory of relations.
 \end{remark}
 
 
@@ -939,8 +941,8 @@ Let $\mu$ be a word with domain $\NN$. The following propositions are equivalent
 
 \begin{proof}
 $(iv)\Rightarrow (iii)$ and $(iii)\Rightarrow (ii)$ are obvious.\\
-$(ii)\Rightarrow (i)$. Suppose that $\age( G_{\mu})$ is  $1^{-}$-w.q.o. We claim   that $\fac(\mu)$ is w.q.o. by the suffix  order.  According to Theorem \ref{thm:ulti-periodic} this implies that  $\mu$ is periodic. The proof of our claim is based on the following observation. Let  $w:= w_0\ldots w_n$ and   $w':= w'_0\ldots w'_{n'}$ be  two finite words. Then  $w$ is a suffix  of  $w'$ if and only if  the labelled graph  $(G_{w}, n)$ embeds in the labelled graph  $(G_{w'}, n')$. Indeed, if $n$ is mapped to  $n'$, then since  $n-1$ is the unique neighbour or nonneighbour of $n$ in  $G_w$ we infer that   $n-1$ is mapped to the  unique neighbour or nonneighbour of $n'$ in  $G_{w'}$. Hence, the labelled graphs obtained by deleting $n$ and $n'$ and labeling them  $n-1$ and $n'-1$ embed in each other.\\
-$(i)\Rightarrow (iv)$. Suppose that  $\mu$ is periodic. Then  the collection $\fac(\mu)^{\leq \omega}$ of words $w$ such that $\fac(w)\subseteq \fac (\mu)$, when ordered by the factor ordering, is covered by finitely many chains. Those  chains are well  founded, hence this collection is b.q.o. According to Laver's Theorem, the collection of countable chains labelled by $\fac(\mu)^{\leq \omega}$ is b.q.o. To conclude that the class $\age(G_{\mu})^{\leq \omega}$ is b.q.o it suffices to show that this is the image of $\fac(\mu)^{\leq \omega}$ by an order preserving map. Let  $(w_x)_{x\in C}$ be a countable chain, set $\oplus_{x\in C} w_x$ be the graph $G$ defined on the disjoint union of the domains of the $w_x$'s such that for $(x, w_x (i)), (y, w_y(j))\in V(G)$, if $x<y$  in $C$, $G((x, w_x (i)),(y, w_y(j)))= w_y(j)\oplus 1$, whereas if $x=y$,  $G((x, w_x (i)),(y, w_y(j)))= G_{w_x} (i, j)$. Observe that if a labeled chain is smaller that an other the results are in the same order. And note that every member of $\fac(\mu)^{\leq \omega}$ is the image of such a process. In order to prove that $\age(G_{\mu})^{\leq \omega}$ is $1^-$-b.q.o,  prove first that the collection of $(G_w, a_w)$ where $w$ is a word such that $\fac (w)\subseteq \fac(\mu)$ and $a_w$ is a constant is b.q.o.  Decompose  each $G_{w}$ into an initial  part and a final part  containing only the label $a_w$. Due to the periodicity of $\mu$, the final parts and the initial parts belong to finitely many chains, thus form a b.q.o. Since the product of two b.q.o. is b.q.o. the collection of $(G_w, a_w)$ forms a b.q.o. Replacing in the construction above one $G_w$ by one  $(G_w, a_w)$ we get the same conclusion.
+$(ii)\Rightarrow (i)$. Suppose that $\age( G_{\mu})$ is  $1^{-}$-w.q.o. We claim   that $\fac(\mu)$ is w.q.o.~ by the suffix  order.  According to Theorem \ref{thm:ulti-periodic} this implies that  $\mu$ is periodic. The proof of our claim is based on the following observation. Let  $w:= w_0\ldots w_n$ and   $w':= w'_0\ldots w'_{n'}$ be  two finite words. Then  $w$ is a suffix  of  $w'$ if and only if  the labelled graph  $(G_{w}, n)$ embeds in the labelled graph  $(G_{w'}, n')$. Indeed, if $n$ is mapped to  $n'$, then since  $n-1$ is the unique neighbour or nonneighbour of $n$ in  $G_w$ we infer that   $n-1$ is mapped to the  unique neighbour or nonneighbour of $n'$ in  $G_{w'}$. Hence, the labelled graphs obtained by deleting $n$ and $n'$ and labeling them  $n-1$ and $n'-1$ embed in each other.\\
+$(i)\Rightarrow (iv)$. Suppose that  $\mu$ is periodic. Then  the collection $\fac(\mu)^{\leq \omega}$ of words $w$ such that $\fac(w)\subseteq \fac (\mu)$, when ordered by the factor ordering, is covered by finitely many chains. Those  chains are well  founded, hence this collection is b.q.o. According to Laver's Theorem, the collection of countable chains labelled by $\fac(\mu)^{\leq \omega}$ is b.q.o. To conclude that the class $\age(G_{\mu})^{\leq \omega}$ is b.q.o.~it suffices to show that this is the image of $\fac(\mu)^{\leq \omega}$ by an order preserving map. Let  $(w_x)_{x\in C}$ be a countable chain, set $\oplus_{x\in C} w_x$ be the graph $G$ defined on the disjoint union of the domains of the $w_x$'s such that for $(x, w_x (i)), (y, w_y(j))\in V(G)$, if $x<y$  in $C$, $G((x, w_x (i)),(y, w_y(j)))= w_y(j)\oplus 1$, whereas if $x=y$,  $G((x, w_x (i)),(y, w_y(j)))= G_{w_x} (i, j)$. Observe that if a labeled chain is smaller that another the results are in the same order. And note that every member of $\fac(\mu)^{\leq \omega}$ is the image of such a process. In order to prove that $\age(G_{\mu})^{\leq \omega}$ is $1^-$-chapter,  prove first that the collection of $(G_w, a_w)$ where $w$ is a word such that $\fac (w)\subseteq \fac(\mu)$ and $a_w$ is a constant is b.q.o. Decompose  each $G_{w}$ into an initial  part and a final part  containing only the label $a_w$. Due to the periodicity of $\mu$, the final parts and the initial parts belong to finitely many chains, thus form a b.q.o. Since the product of two b.q.o.~is b.q.o.~the collection of $(G_w, a_w)$ forms a b.q.o. Replacing in the construction above one $G_w$ by one  $(G_w, a_w)$ we get the same conclusion.
 \end{proof}
 
 
@@ -978,7 +980,7 @@ A hereditary class $\mathcal{C}$ of finite graphs is minimal prime if and only i
 \end{theorem}
 
 \begin{proof}
-The sufficient condition follows from Theorems \ref{thm:almostmultigraphs} and  \ref{thm:uniformly-ages}  and Chapter 6 page 109 of the first author's thesis \cite{oudrar}.
+The sufficient condition follows from Theorems \ref{thm:almostmultigraphs} and  \ref{thm:uniformly-ages}  and chapter 6 page 109 of the first author's thesis \cite{oudrar}.
 
 The necessary condition follows essentially from Theorem \ref{thm:chudnovsky}.  Let $\mathcal C$ be a minimal prime age. Then $\mathcal C$ contains infinitely many prime graphs  of one of the types  given in Theorem \ref{thm:chudnovsky}.   If for an example, $\mathcal C$ contains infinitely many chains,  that is graphs of the form $G_{\mu}$ for $\mu$  finite, then, since it is minimal prime, we claim that this is the age of some $G_{\mu}$ with $\mu$ uniformly recurrent. Indeed, let $\mathcal{A}$ be an age containing $0$-$1$ graphs $G_w$ for arbitrarily long finite words $w$. We prove that  $\mathcal{A}$ contains the age of a graph $G_\mu$ where $\mu$ is a uniformly recurrent word. Indeed, let $W$ be the set of finite words $w$ such that $G_w\in  \mathcal{A}$. Clearly, $W$ is an infinite hereditary set of finite words. It follows from Lemma \ref{lem:contains minimal} that $W$ contains an initial segment $U$ which is J\'onsson. It follows from the equivalence $(i) \Leftrightarrow  (iii)$ of Theorem \ref{unif-recurrent} that $U=\fac(\mu)$ where $\mu$ is a uniformly recurrent word. We now prove that $\age(G_\mu)\subseteq  \mathcal{A}$. Let $H\in  \age(G_\mu)$. There exists then $w\in \fac(\mu)$ such that $H$ is an induced subgraph of $G_w$. But $w\in \fac(\mu)\subseteq W$. Thus $G_w\in \mathcal{A}$ as required. For the other cases, use the structure of the infinite graphs described in  Figures \ref{fig:list-graph-min-1} and  \ref{fig:list-graph-min-2}.
 \end{proof}
@@ -1014,8 +1016,8 @@ To prove the necessary condition, let $\mathcal{C}$ be a minimal hereditary clas
 
 \begin{corollary}\label{cor:thm:charact-minimal-prime-ages-bichains}
 \begin{enumerate}[$(1)$]
-  \item A hereditary class $\mathcal{C}$ of finite comparability graphs is minimal prime if and only if $\mathcal{C}=\age(G_\mu)$ for some uniformly recurrent word on $\NN$, or \\
-   $\mathcal{C}\in  \{\age(G_0), \age (G_1), \age(\overline G_1), \age(G_3), \age(G_5), \age(G_6), \age(\overline G_6)\}$.
+  \item A hereditary class $\mathcal{C}$ of finite comparability graphs is minimal prime if and only if $\mathcal{C}=\age(G_\mu)$ for some uniformly recurrent word on $\NN$, or
+   \[\mathcal{C}\in  \{\age(G_0), \age (G_1), \age(\overline G_1), \age(G_3), \age(G_5), \age(G_6), \age(\overline G_6)\}.\]
 
   \item A hereditary class $\mathcal{C}$ of finite permutation graphs is minimal prime if and only if $\mathcal{C}=\age(G_\mu)$ for some uniformly recurrent word on $\NN$, or \\
    $\mathcal{C}\in  \{\age (G_1), \age(\overline G_1), \age(G_5), \age(G_6), \age(\overline G_6)\}$.
@@ -1029,7 +1031,7 @@ We end this section with the following conjecture.
 \subsection{Bounds of minimal prime hereditary classes}\label{section:bornes}
 
 
-We recall that a \emph{bound} of a hereditary class $\mathcal C$ of finite structures (e.g. graphs, ordered sets) is any structure $R\not \in \mathcal C$ such that every proper induced substructure of $R$ belongs to $\mathcal C$.
+We recall that a \emph{bound} of a hereditary class $\mathcal C$ of finite structures (e.g.~graphs, ordered sets) is any structure $R\not \in \mathcal C$ such that every proper induced substructure of $R$ belongs to $\mathcal C$.
 
 As we have seen in Theorem \ref{thm:charact-minimal-prime-ages} minimal prime ages of graphs belong either to $\mathcal L$, in which case they have finitely many bounds since they are ages of multichainable graphs (Theorem \ref{thm:multichain}), or they are of the form $\age (G_{\mu})$ with $\mu$ uniformly recurrent.
 
@@ -1037,14 +1039,14 @@ If $\mu$ is a $0$-$1$ periodic word, $\age(G_\mu)$ may have infinitely many boun
 
 \begin{theorem}\label{thm:bound-uniform} Let $\mu$ be a $0$-$1$ uniformly recurrent word.
 \begin{enumerate} [$(1)$]
-\item  If $\mu$ is  non periodic,  then $\age(G_\mu)$ has infinitely many bounds;
+\item  If $\mu$ is  nonperiodic,  then $\age(G_\mu)$ has infinitely many bounds;
 \item If $\mu$ is  periodic and nonconstant, then $\age(G_{\mu})$ has finitely many bounds.
 \end{enumerate}
 \end{theorem}
 
 
 The proof of Theorem \ref{thm:bound-uniform} is given in Section \ref{sec:proof-thm:bound-uniform}.
-In \cite{brignall-engen-vatter}, Brignall and al  provided an example of a hereditary class of permutation graphs which is w.q.o., has finitely many bounds,  but is not labelled w.q.o. solving negatively a conjecture of  Korpelainen and al  \cite{korpelainen-lozin-razgon}.
+In \cite{brignall-engen-vatter}, Brignall and al  provided an example of a hereditary class of permutation graphs which is w.q.o.~, has finitely many bounds,  but is not labelled w.q.o.~ solving negatively a conjecture of  Korpelainen and al  \cite{korpelainen-lozin-razgon}.
 
 As stated in $(2)$ of Theorem \ref {thm:bound-uniform}, ages of $0$-$1$ graphs corresponding to periodic and nonconstant words provide  infinitely many examples of such classes. Note that these classes are $1^-$-w.q.o.
 
@@ -1082,10 +1084,14 @@ Theorem \ref{thm:permutation-graph} readily follows from Lemma \ref {lem:gw-perm
 \end{lemma}
 
  \begin{proof}
- Let $k\in \{0,\ldots, n-3\}$ and $j\in \{k+2,\ldots, n-1\}$.\\
-\textbf{Case 1:} $j>k+2$.\\
-Suppose $w_j=0$. Then $j$ is adjacent to all vertices of $\{-1,0,\ldots, k+1\}$. It follows from the algorithm described in Lemma \ref{lem:one-extension} that in a transitive orientation of $G_w$ the vertex $j$ is larger than all elements of $\{-1,0,\ldots, k+1\}$ or the vertex $j$ is smaller than all elements of $\{-1,0,\ldots, k+1\}$. Hence, if $\{L_w,M_w\}$ is a realizer of a transitive orientation of $G_w$, then $j$, in both $L_w$ and  $M_w$,  is either above all elements of $\{-1,0,\ldots, k+1\}$ or is below all elements of $\{-1,0,\ldots, k+1\}$. Hence, $j\not \in I$. We now consider the case $w_j=1$. Then $j$ is not adjacent to any vertex of $\{-1,0,\ldots, k+1\}$. Hence, if $\{L_w, M_w\}$ is a realizer of a transitive orientation of $G_w$, then $j$ is either above all elements of $\{-1,0,\ldots, k+1\}$ in $L_w$ and below all elements of $\{-1,0,\ldots, k+1\}$ in $M_w$,  or $j$ is below all elements of $\{-1,0,\ldots, k+1\}$ in $L_w$ and above all elements of $\{-1,0,\ldots, k+1\}$ in $M_w$. Hence, $j\not \in I$.\\
-\textbf{Case 2:} $j=k+2$.\\
+ Let $k\in \{0,\ldots, n-3\}$ and $j\in \{k+2,\ldots, n-1\}$.
+
+ \medskip
+\noindent \textsc{Case 1:} $j>k+2$.\\
+Suppose $w_j=0$. Then $j$ is adjacent to all vertices of $\{-1,0,\ldots, k+1\}$. It follows from the algorithm described in Lemma \ref{lem:one-extension} that in a transitive orientation of $G_w$ the vertex $j$ is larger than all elements of $\{-1,0,\ldots, k+1\}$ or the vertex $j$ is smaller than all elements of $\{-1,0,\ldots, k+1\}$. Hence, if $\{L_w,M_w\}$ is a realizer of a transitive orientation of $G_w$, then $j$, in both $L_w$ and  $M_w$,  is either above all elements of $\{-1,0,\ldots, k+1\}$ or is below all elements of $\{-1,0,\ldots, k+1\}$. Hence, $j\not \in I$. We now consider the case $w_j=1$. Then $j$ is not adjacent to any vertex of $\{-1,0,\ldots, k+1\}$. Hence, if $\{L_w, M_w\}$ is a realizer of a transitive orientation of $G_w$, then $j$ is either above all elements of $\{-1,0,\ldots, k+1\}$ in $L_w$ and below all elements of $\{-1,0,\ldots, k+1\}$ in $M_w$,  or $j$ is below all elements of $\{-1,0,\ldots, k+1\}$ in $L_w$ and above all elements of $\{-1,0,\ldots, k+1\}$ in $M_w$. Hence, $j\not \in I$.
+
+\medskip
+\noindent\textsc{Case 2:} $j=k+2$.\\
 We may assume without loss of generality that $k+1$ is maximal in the restriction of a transitive orientation $P$ of $G_{w}$ and $L_{w}$ to $\{-1,0,\ldots,k+1\}$ (otherwise consider the dual of $P$ which is a transitive orientation of the restriction of $G_{w}$ to $\{-1,0,\ldots,k+1\}$). It follows from the algorithm described in Lemma \ref{lem:one-extension} that $k+2\not \in I$ as required.
 \end{proof}
 
@@ -1116,7 +1122,7 @@ If $\mu$ has finitely many $0$'s or $1$'s, then there exists a final interval $I
 \begin{center}
 \leavevmode \epsfxsize=3in \epsfbox{0011}
 \end{center}
-\caption{An embedding into $\NN \times \ZZ$ of a transitive orientation of the graph corresponding to the periodic $0$-$1$ sequence $\mu:=001100110011\ldots$.}
+\caption{An embedding into $\NN \times \ZZ$ of a transitive orientation of the graph corresponding to the periodic $0$-$1$ sequence $\mu:=001100110011\ldots.$}
 \label{fig:omega-z}
 \end{figure}
 
@@ -1124,20 +1130,20 @@ If $\mu$ has finitely many $0$'s or $1$'s, then there exists a final interval $I
 We now provide examples of $P_\mu$ that have realizers of type $(\omega,\omega^*+\omega)$ and $(\omega^*+\omega,\omega^*+\omega)$.
 
 
-\begin{example}Let $\mu:=001100110011\ldots$. The order types of a linear extension in a realizer of  $P_\mu$ are $\omega$ and $\omega^*+\omega$. Indeed, an embedding of $P_\mu$ into $\NN \times \ZZ$ is depicted in Figure \ref{fig:omega-z}. It follows easily that $P_\mu$ has a realizer of type $(\omega,\omega^*+\omega)$. Since $P_\mu$ is prime it has a unique realizer up to a transposition.
+\begin{example}Let $\mu:=001100110011\ldots.$ The order types of a linear extension in a realizer of  $P_\mu$ are $\omega$ and $\omega^*+\omega$. Indeed, an embedding of $P_\mu$ into $\NN \times \ZZ$ is depicted in Figure \ref{fig:omega-z}. It follows easily that $P_\mu$ has a realizer of type $(\omega,\omega^*+\omega)$. Since $P_\mu$ is prime it has a unique realizer up to a transposition.
 \end{example}
 
 \begin{figure}[h]
 \begin{center}
-\leavevmode \epsfxsize=5in \epsfbox{011}
+\leavevmode \epsfxsize=4.5in \epsfbox{011}
 \end{center}
-\caption{An embedding into $\ZZ \times \ZZ$ of a transitive orientation of the graph corresponding to the periodic $0$-$1$ sequence $\mu:=011011011\ldots$.}
+\caption{An embedding into $\ZZ \times \ZZ$ of a transitive orientation of the graph corresponding to the periodic $0$-$1$ sequence $\mu:=011011011\ldots.$}
 \label{fig:z-z}
 \end{figure}
 
 
 
-\begin{example}Let $\mu:=011011011\ldots$. The order types of a linear extension in a realizer of  $P_\mu$ is $\ZZ$. Indeed, an embedding of $P_\mu$ into $\ZZ \times \ZZ$ is depicted in Figure \ref{fig:z-z}. It follows easily that $P_\mu$ has a realizer of type $(\omega^*+\omega,\omega^*+\omega)$. Since $P_\mu$ is prime it has a unique realizer up to a transposition.
+\begin{example}Let $\mu:=011011011\ldots.$ The order types of a linear extension in a realizer of  $P_\mu$ is $\ZZ$. Indeed, an embedding of $P_\mu$ into $\ZZ \times \ZZ$ is depicted in Figure \ref{fig:z-z}. It follows easily that $P_\mu$ has a realizer of type $(\omega^*+\omega,\omega^*+\omega)$. Since $P_\mu$ is prime it has a unique realizer up to a transposition.
 \end{example}
 
 
@@ -1193,7 +1199,7 @@ Let $G:=(X,E)$ be a graph and $\{x,y,z\} \subseteq X$. We say that $z$ \emph{sep
 
 \begin{lemma}\label{lem:module}Let $I:=\{i_1,\ldots,i_n, \ldots\}$ be an interval of $\NN$ of cardinality at least $3$, $\mu$ be a $0$-$1$ sequence on $I$ and $i_0=i_1-1$. For $k\geq 2$, $\{i_0,\ldots,i_{k-1}\}$ is a module of $G_\mu \setminus \{i_j\}$ if and only if $k=j$.
 \end{lemma}
-\begin{proof}We only need to prove the forward implication. Suppose that $\{i_0,\ldots,i_{k-1}\}$ is a module of $G_\mu \setminus \{i_j\}$. Then $i_j\not \in \{i_0,\ldots,i_{k-1}\}$ and hence $k\leq j$. Since $i_k$ is the only vertex that separates $i_{k-1}$ and $i_{k-2}$ (recall that $k\geq 2$) we infer that $j=k$.
+\begin{proof}We only need to prove the forward implication. Suppose that $\{i_0,\ldots,\allowbreak i_{k-1}\}$ is a module of $G_\mu \setminus \{i_j\}$. Then $i_j\not \in \{i_0,\ldots,i_{k-1}\}$ and hence $k\leq j$. Since $i_k$ is the only vertex that separates $i_{k-1}$ and $i_{k-2}$ (recall that $k\geq 2$) we infer that $j=k$.
 \end{proof}
 
 \begin{corollary}\label{cor:module}Let $I:=\{i_1,\ldots,i_n\}$ be an interval of $\NN$ of cardinality at least $3$, $\mu$ be a $0$-$1$ sequence on $I$ and $i_0=i_1-1$. We suppose $G_\mu$ is prime and let $x\in \{i_0\}\cup I$. If $G_\mu \setminus \{x\}$ is prime, then $x\in \{i_0,i_1,i_n\}$.
@@ -1226,14 +1232,14 @@ In the next lemma we state some properties of modules of $G_\mu$ when $\mu$ is a
 \begin{enumerate}[$(1)$]
 \item Let $i_j,i_k\in M$ with $j<k$.
 \begin{enumerate}[$(a)$]
-\item Suppose $i_{k+1}\in I$. Since $i_j,i_k\in M$  and $i_{k+1}$ separates $i_j$ and $i_k$ we infer that $i_{k+1}\in M$. This proves Item $(1) (a)$. \item Since $M$ contains at least two distinct elements,  Item $(1) (b)$ now follows by repeatedly applying Item $(1) (a)$.
-    \item Suppose for a contradiction that $\{i_0, i_1\} \subseteq M$. It follows from Item $(1)(b)$ that $I\subseteq M$. This is impossible since $M$ is nontrivial. This proves that at least one of $i_0$ or $i_1$ is not in $M$. Suppose that $M\cap\{i_0, i_1\}= \emptyset$. Let $k$ be the smallest positive integer such that $i_k\in M$ (note that $k\geq 2$). Since $M$ is nontrivial there exists  some $j>k$ such that $i_j\in M$. Since $i_{k-1}\not \in M$, $i_{k-1}$ cannot separate $i_k$ and $i_{j}$. Since  $i_{k-1}$ and $i_{k}$ are  consecutive, $\mu(i_k) \not= \mu (i_j)$. Hence, $i_0$ separates the two elements $i_{k}$ and  $i_{j}$ of $M$. Since $i_0\not \in M$ and $M$ is a module,  we obtain a contradiction. This proves Item $(1) (c)$.
+\item Suppose $i_{k+1}\in I$. Since $i_j,i_k\in M$  and $i_{k+1}$ separates $i_j$ and $i_k$ we infer that $i_{k+1}\in M$. This proves item $(1) (a)$. \item Since $M$ contains at least two distinct elements,  item $(1) (b)$ now follows by repeatedly applying item $(1) (a)$.
+    \item Suppose for a contradiction that $\{i_0, i_1\} \subseteq M$. It follows from item $(1)(b)$ that $I\subseteq M$. This is impossible since $M$ is nontrivial. This proves that at least one of $i_0$ or $i_1$ is not in $M$. Suppose that $M\cap\{i_0, i_1\}= \emptyset$. Let $k$ be the smallest positive integer such that $i_k\in M$ (note that $k\geq 2$). Since $M$ is nontrivial there exists  some $j>k$ such that $i_j\in M$. Since $i_{k-1}\not \in M$, $i_{k-1}$ cannot separate $i_k$ and $i_{j}$. Since  $i_{k-1}$ and $i_{k}$ are  consecutive, $\mu(i_k) \not= \mu (i_j)$. Hence, $i_0$ separates the two elements $i_{k}$ and  $i_{j}$ of $M$. Since $i_0\not \in M$ and $M$ is a module,  we obtain a contradiction. This proves item $(1) (c)$.
 \end{enumerate}
 
-\item Let  $F$ be the largest final segment of $I$ included in $M$.  We prove that $F$ is nonempty. Indeed, since $M$ is nontrivial, it has at least two elements $i_j,i_k$ with $j<k$. From Item $(1) (b)$ it follows that either $i_{k+1}\in I$ and hence the final segment $\{m\in I : i_k\leq m\}$ is nonempty and is a subset  of $M$. Or, $\max (I)=i_k$ and $\{i_k\}$ is a final segment of $I$ and belongs to $M$.
+\item Let  $F$ be the largest final segment of $I$ included in $M$.  We prove that $F$ is nonempty. Indeed, since $M$ is nontrivial, it has at least two elements $i_j,i_k$ with $j<k$. From item $(1) (b)$ it follows that either $i_{k+1}\in I$ and hence the final segment $\{m\in I : i_k\leq m\}$ is nonempty and is a subset  of $M$. Or, $\max (I)=i_k$ and $\{i_k\}$ is a final segment of $I$ and belongs to $M$.
 \item
 \begin{enumerate}[$(a)$]
-\item Let $l,m\in F\setminus \{\min(F)\}$. Since $\min(F)-1\not \in M$ and $M$ is a module, we infer that the vertex $\min(F)-1$ of $G_{\mu}$ is either adjacent to both $l$ and $m$ or not adjacent to both $l$ and $m$. Thus $\mu(l)=\mu(m)$ and $\mu$ is constant on $F\setminus \{\min(F)\}$ as required. Since $\min(F)$ and $\min(F)+1$ are elements of $M$ and since $\min(F)-1$ and $\min(F)$ are consecutive in $I$ we must have $\mu(\min(F))=\mu(\min(F)+1)+1$, that is $\mu(\min(F))\neq \mu(\min(F)+1)$, proving Item $(3) (a)$.
+\item Let $l,m\in F\setminus \{\min(F)\}$. Since $\min(F)-1\not \in M$ and $M$ is a module, we infer that the vertex $\min(F)-1$ of $G_{\mu}$ is either adjacent to both $l$ and $m$ or not adjacent to both $l$ and $m$. Thus $\mu(l)=\mu(m)$ and $\mu$ is constant on $F\setminus \{\min(F)\}$ as required. Since $\min(F)$ and $\min(F)+1$ are elements of $M$ and since $\min(F)-1$ and $\min(F)$ are consecutive in $I$ we must have $\mu(\min(F))=\mu(\min(F)+1)+1$, that is $\mu(\min(F))\neq \mu(\min(F)+1)$, proving item $(3) (a)$.
     \item It follows from $(3)(a)$ that every element $m\in I\cup\{i_0\}$ such that $m<\min(F)-1$ is adjacent to $\min(F)$ but not adjacent to $\min(F)+1$ or vice versa. Since $\min(F)$ and $\min(F)+1$ are elements of $M$ and $M$ is a module we infer that $m\in M$. Hence, $\{m\in I : m\leq \min(F)-2\}\subseteq M$ proving item $(3) (b)$.
         \item It follows from  $(1)(c)$ and $(3)(b)$ that $\min(F)\in \{i_1,i_2\}$. If $\min(F)=i_1$, then $F=I$. Else if $\min(F)=i_2$, then $F=I\setminus \{i_1\}$. This completes the proof of $(3)(c)$ and of the lemma.
         \end{enumerate}
@@ -1252,25 +1258,26 @@ Let $I$ be an interval of $\NN$ and  $G_{\mu}$ be the graph on $\{\min(I)-1\}\cu
 \end{proposition}
 
 \begin{proof} We recall that a graph on at most two vertices is prime. Hence, if $G_{\mu}$ has a nontrivial module, then $|I|\geq 2$. \\
-\textbf{Claim:} If $|I|=2$, then $G_\mu$ has exactly one nontrivial module.\\
-\textbf{\emph{Proof of Claim:}} We only consider the case $\mu(i_1)=0$ and deduce the other case by considering $\overline{\mu}$. By inspection, if $\mu(i_2)=0$, then $\{i_0,i_2\}$ is the only nontrivial module of $G_\mu$. if $\mu(i_2)=1$, then $\{i_1,i_2\}$ is the only nontrivial module of $G_\mu$.\hfill $\Box$
+\noindent \textsc{Claim.} If $|I|=2$, then $G_\mu$ has exactly one nontrivial module.
+\begin{proof}[Proof of claim]We only consider the case $\mu(i_1)=0$ and deduce the other case by considering $\overline{\mu}$. By inspection, if $\mu(i_2)=0$, then $\{i_0,i_2\}$ is the only nontrivial module of $G_\mu$. if $\mu(i_2)=1$, then $\{i_1,i_2\}$ is the only nontrivial module of $G_\mu$.
+\end{proof}
 
 \begin{enumerate}[$(1)$]
-\item We use the characterisation of modules of $G_\mu$ found in Item $(2)$. We consider all possible pairs of such modules. %Unless $n\leq 3$, in each case we derive a contradiction.
-    \begin{enumerate}[{Case} 1.]
+\item We use the characterisation of modules of $G_\mu$ found in item $(2)$. We consider all possible pairs of such modules. %Unless $n\leq 3$, in each case we derive a contradiction.
+    \begin{enumerate}[\textsc{Case} 1:]
 
     \item $\{i_0,i_n\}$ and $\{i_1,i_n\}$ are both modules of $G_\mu$.\\
-    Since $\{i_0,i_n\}\cap \{i_1,i_n\}\neq \varnothing$ and the union of two modules with nonempty intersection is a module (see Item $(2)$ of Lemma \ref{lem:prop-modules}) we infer that $A:=\{i_0,i_n\}\cup \{i_1,i_n\}= \{i_0,i_1,i_n\}$ is a module of $G_\mu$. It follows from Item $(2)$ that $A$ is trivial. Since $A$ has $3$ elements we infer that $A=\{i_0\}\cup I$. This implies that $|I|=2$ and hence $n=2$. We derive a contradiction from the Claim. %Now suppose $\mu(i_1)=0$. Then $i_0$ is not adjacent to $i_1$. Since $\{i_1,i_2\}$ is a module of $G_\mu$ we infer that $i_0$ is not adjacent to $i_2$, that is $\mu(i_2)=1$. But then $i_1$ is adjacent to $i_2$ and not adjacent to $i_0$. This contradicts our assumption that $\{i_0,i_2\}$ is a module of $G_\mu$. We obtain a similar contradiction if $\mu(i_1)=1$.
+    Since $\{i_0,i_n\}\cap \{i_1,i_n\}\neq \varnothing$ and the union of two modules with nonempty intersection is a module (see item $(2)$ of Lemma \ref{lem:prop-modules}) we infer that $A:=\{i_0,i_n\}\cup \{i_1,i_n\}= \{i_0,i_1,i_n\}$ is a module of $G_\mu$. It follows from item $(2)$ that $A$ is trivial. Since $A$ has $3$ elements we infer that $A=\{i_0\}\cup I$. This implies that $|I|=2$ and hence $n=2$. We derive a contradiction from the claim. %Now suppose $\mu(i_1)=0$. Then $i_0$ is not adjacent to $i_1$. Since $\{i_1,i_2\}$ is a module of $G_\mu$ we infer that $i_0$ is not adjacent to $i_2$, that is $\mu(i_2)=1$. But then $i_1$ is adjacent to $i_2$ and not adjacent to $i_0$. This contradicts our assumption that $\{i_0,i_2\}$ is a module of $G_\mu$. We obtain a similar contradiction if $\mu(i_1)=1$.
 
     \item $I$ and $\{i_0\}\cup I\setminus \{i_1\}$ are both modules of $G_\mu$.\\
-    Since the intersection of two modules is a module we infer that $A:=I\cap (\{i_0\}\cup I\setminus \{i_1\})= I\setminus \{i_1\}$ is a module of $G_\mu$. It follows from Item $(2)$ that $A$ is trivial. Hence, $A=\varnothing$ or $A$ is a singleton or $A=\{i_0\}\cup I$. This last case is not possible.  The case $A=\varnothing$ is also not possible because otherwise $I=\{i_1\}$, which contradicts $|I|\geq 2$. We are left with the case $A$ is a singleton, that is $I$ has two elements. We derive a contradiction from the Claim.. %A similar proof as in Case 1 yields a contradiction.
+    Since the intersection of two modules is a module we infer that $A:=I\cap (\{i_0\}\cup I\setminus \{i_1\})= I\setminus \{i_1\}$ is a module of $G_\mu$. It follows from item $(2)$ that $A$ is trivial. Hence, $A=\varnothing$ or $A$ is a singleton or $A=\{i_0\}\cup I$. This last case is not possible.  The case $A=\varnothing$ is also not possible because otherwise $I=\{i_1\}$, which contradicts $|I|\geq 2$. We are left with the case $A$ is a singleton, that is $I$ has two elements. We derive a contradiction from the claim. %A similar proof as in Case 1 yields a contradiction.
 
     \item $\{i_0,i_n\}$ and $I$ are both modules in $G_\mu$.\\
-    We apply Item $(3)$ of Lemma \ref{lem:prop-modules} with $M:=\{i_0,i_n\}$ and $N:=I$. Since $M\setminus N\neq \varnothing$, then $A:=N\setminus M=I\setminus \{i_n\}$ is a module of $G_\mu$. It follows from Item $(2)$ that $A$ is trivial. Hence, $A=\varnothing$ or $A$ is a singleton or $A=\{i_0\}\cup I$. This last case is not possible.  The case $A=\varnothing$ is also not possible because otherwise $I=\{i_n\}$, which contradicts $|I|\geq 2$. We are left with the case $A$ is a singleton, that is $I$ has two elements. We derive a contradiction from the Claim. %A similar proof as in Case 1 yields a contradiction.
+    We apply item $(3)$ of Lemma \ref{lem:prop-modules} with $M:=\{i_0,i_n\}$ and $N:=I$. Since $M\setminus N\neq \varnothing$, then $A:=N\setminus M=I\setminus \{i_n\}$ is a module of $G_\mu$. It follows from item $(2)$ that $A$ is trivial. Hence, $A=\varnothing$ or $A$ is a singleton or $A=\{i_0\}\cup I$. This last case is not possible.  The case $A=\varnothing$ is also not possible because otherwise $I=\{i_n\}$, which contradicts $|I|\geq 2$. We are left with the case $A$ is a singleton, that is $I$ has two elements. We derive a contradiction from the claim. %A similar proof as in Case 1 yields a contradiction.
 
 
 \item $\{i_1,i_n\}$ and $\{i_0\}\cup I\setminus \{i_1\}$ are both modules of $G_\mu$.\\
-We apply Item $(3)$ of Lemma \ref{lem:prop-modules} with $M:=\{i_1,i_n\}$ and $N:=\{i_0\}\cup I\setminus \{i_1\}$. Since $M\setminus N\neq \varnothing$, then $A:=N\setminus M=\{i_0\} \cup I\setminus \{i_1,i_n\}$ is a module of $G_\mu$. It follows from Item $(2)$ that $A$ is trivial. Hence, $A=\varnothing$ or $A$ is a singleton or $A=\{i_0\}\cup I$. This last case and the case $A=\varnothing$ are not possible. We are left with the case $A$ is a singleton. Since $i_0\not \in I\setminus \{i_1,i_n\}$ we infer that $I\setminus \{i_1,i_n\}=\varnothing$ and hence $I$ has at most two elements. We derive a contradiction from $|I|\geq 2$ in the case $I$ is a singleton, and from the Claim in the case $|I|=2$. %A similar proof as in Case 1 yields a contradiction.
+We apply item $(3)$ of Lemma \ref{lem:prop-modules} with $M:=\{i_1,i_n\}$ and $N:=\{i_0\}\cup I\setminus \{i_1\}$. Since $M\setminus N\neq \varnothing$, then $A:=N\setminus M=\{i_0\} \cup I\setminus \{i_1,i_n\}$ is a module of $G_\mu$. It follows from item $(2)$ that $A$ is trivial. Hence, $A=\varnothing$ or $A$ is a singleton or $A=\{i_0\}\cup I$. This last case and the case $A=\varnothing$ are not possible. We are left with the case $A$ is a singleton. Since $i_0\not \in I\setminus \{i_1,i_n\}$ we infer that $I\setminus \{i_1,i_n\}=\varnothing$ and hence $I$ has at most two elements. We derive a contradiction from $|I|\geq 2$ in the case $I$ is a singleton, and from the claim in the case $|I|=2$. %A similar proof as in Case 1 yields a contradiction.
 
 
     \item $\{i_1,i_n\}$ and $I$ are both modules in $G_\mu$.\\
@@ -1280,8 +1287,9 @@ We apply Item $(3)$ of Lemma \ref{lem:prop-modules} with $M:=\{i_1,i_n\}$ and $N
 Since $\{i_0\}\cup I\setminus \{i_1\}$  is a module it follows from (3)(c) of Lemma \ref{lem:1} that $\mu$ is constant on $I\setminus \{i_1,i_2\}$ and $\mu(i_2)\neq \mu(i_n)$. Then $n\leq 3$ because otherwise $i_{n-1}$ separates $i_0$ and $i_n$ contradicting our assumption that  $\{i_0,i_n\}$ is a module in $G_\mu$. It follows that $\mu=110$ or $\mu=001$.
 
 \end{enumerate}
-\item Let $M$ be nontrivial module of $G_{\mu}$. Suppose first that  $M$ has cardinality at least $3$. Let $F$ be the largest  final segment of $I$ included in $M$. From $(2)$ of Lemma \ref{lem:1}, $F$ is nonempty. Since $M$ has at least $3$ elements, it follows from Item $(1)(b)$ and $(1)(c)$ of Lemma  \ref{lem:1}  that $F$ has at least two elements. It follows from $(3)(c)$ of Lemma  \ref{lem:1} that $F=I$ or $F=I\setminus \{i_1\}$. Since $F\subseteq M\subset  I\cup \{i_0\}$, if  $F=I$, then $M=I$.  Else, it follows from $(1)(c)$ of Lemma  \ref{lem:1} that $i_0\in M$. Hence, $M=\{i_0\}\cup I\setminus \{i_1\}$.\\
-We now consider the case $M$ has exactly two elements. It  follows from Item $(1) (b)$ of Lemma \ref{lem:1} that $i_{n}\in M$. It follows from Item $(1) (c)$ of Lemma \ref{lem:1} that exactly one of $i_0$ and $i_1$ is in $M$. Hence, $M=\{i_0,i_n\}$ or $M=\{i_1,i_n\}$.
+\item Let $M$ be nontrivial module of $G_{\mu}$. Suppose first that  $M$ has cardinality at least $3$. Let $F$ be the largest  final segment of $I$ included in $M$. From $(2)$ of Lemma \ref{lem:1}, $F$ is nonempty. Since $M$ has at least $3$ elements, it follows from item $(1)(b)$ and $(1)(c)$ of Lemma  \ref{lem:1}  that $F$ has at least two elements. It follows from $(3)(c)$ of Lemma  \ref{lem:1} that $F=I$ or $F=I\setminus \{i_1\}$. Since $F\subseteq M\subset  I\cup \{i_0\}$, if  $F=I$, then $M=I$.  Else, it follows from $(1)(c)$ of Lemma  \ref{lem:1} that $i_0\in M$. Hence, $M=\{i_0\}\cup I\setminus \{i_1\}$.
+
+We now consider the case $M$ has exactly two elements. It  follows from item $(1) (b)$ of Lemma \ref{lem:1} that $i_{n}\in M$. It follows from item $(1) (c)$ of Lemma \ref{lem:1} that exactly one of $i_0$ and $i_1$ is in $M$. Hence, $M=\{i_0,i_n\}$ or $M=\{i_1,i_n\}$.
 \end{enumerate}
 The proof of the proposition is now complete.
 \end{proof}
@@ -1289,7 +1297,7 @@ The proof of the proposition is now complete.
 
 
 It should be mentioned that the result of Proposition \ref{lem:6} for the particular case where the interval
-$I$ is finite, can be deduced from Lemma 3.4 (see FIGURE 7) of \cite{Alzohairi}
+$I$ is finite, can be deduced from Lemma 3.4 (see Figure 7) of \cite{Alzohairi}
  which specifies the enumeration of the vertices of the
 decomposable chains which were described in Figure 3 of \cite{chudnovsky} as a
 consequence of Proposition 2.2 of \cite{chudnovsky}.
@@ -1323,22 +1331,22 @@ In the next proposition we show that $G_\mu$ not being prime forces the sequence
 
 \begin{proposition}\label{lem:6'}
 Let $I:=\{i_1,\ldots, i_n\}$ be a finite  interval of $\NN$,  $i_0=i_1-1$,  and let $\mu$ be a $0$-$1$ sequence on $I$. Suppose $G_\mu$ is not prime and let $M$ be a nontrivial module of $G_\mu$.
-\begin{enumerate}[{Case} 1.]
+\begin{enumerate}[\textsc{Case} 1:]
   \item $M$ has cardinality $2$. Then  \underline{either}  $M=\{i_0,i_n\}$ and either $(n=2$ and $(\mu=00$ or $\mu=11))$, or $n>2$  and  ($\mu=1\underbrace{00\ldots 0}_{n-3} 10$ or $\mu=0\underbrace{11\ldots 1}_{n-3} 01$), \underline{or} $M=\{i_1,i_n\}$, and either $(n=3$ and $(\mu=100$ or $\mu=011))$, or $n>3$ and $(\mu=11\underbrace{00\ldots 0}_{n-4} 10$ or $\mu=00\underbrace{11\ldots 1}_{n-4} 01)$.
   \item  $M$ has cardinality $n$. Then  \underline{either} $M=I$ and  $(\mu=1\underbrace{00\ldots 0}_{n-1}$ or $\mu=0\underbrace{11\ldots 1}_{n-1})$, \underline{or} $M=\{i_0\}\cup I\setminus\{i_1\}$ and   $(\mu=00\underbrace{11\ldots 1}_{n-2}$ or $\mu=11\underbrace{00\ldots 0}_{n-2})$. In particular, $M$ induces a path or the complement of a path in $G_{\mu}$.
    \end{enumerate}
 \end{proposition}
 
 \begin{proof}Since $G_{\mu}$ and $G_{\overline{\mu}}$ have the same modules (this follows from Lemma \ref{lem:module-complement}) we may assume without loss of generality that $\mu(i_n)=0$.
-\begin{enumerate} [{Case} 1.]
+\begin{enumerate} [\textsc{Case 1:}]
 
-  \item Suppose $M$ has exactly two elements. It follows from Item (2)  of Proposition \ref {lem:6}  that either $M=\{i_0,i_n\}$ or $M=\{i_1,i_n\}$.
+  \item Suppose $M$ has exactly two elements. It follows from item (2)  of Proposition \ref {lem:6}  that either $M=\{i_0,i_n\}$ or $M=\{i_1,i_n\}$.
       Suppose $M=\{i_0,i_n\}$. It follows from our assumption $\mu(i_n)=0$ that $i_{n}$ is not adjacent to $i_{n-1}$ and $i_{n}$ is adjacent to $i_k$ for all $k<n-1$. Since $\{i_0,i_n\}$ is a module we infer that $i_{0}$ cannot be adjacent to $i_{n-1}$ and $i_0$ is adjacent to $i_k$ for all $1\leq k<n-1$. It follows that $\mu(i_{n-1})=1$ if $i_{n-1}\neq i_1$, and $\mu(i_{n-1})=0$ if $i_{n-1}= i_1$, that is if $n=2$. Furthermore, $\mu(i_k)=0$ for all $1<k<n-1$ and $\mu(i_{1})=1$. Thus $\mu=00$ if $n=2$ and $\mu=1\underbrace{00\ldots 0}_{n-3} 10$ if $n>2$.
 
       Suppose $M=\{i_1,i_n\}$. It follows from our assumption $\mu(i_n)=0$ that $i_{n}$ is not adjacent to $i_{n-1}$ and $i_{n}$ is adjacent to $i_k$ for all $k<n-1$. Hence, $i_{1}$ cannot be adjacent to $i_{n-1}$ and $i_1$ is adjacent to $i_0$ and to $i_k$ for all $2<k<n-1$. It follows that ($\mu(i_{n-1})=0$ if $n=3$) and ($\mu(i_{n-1})=1$ if $n>3$) and $\mu(i_k)=0$ for all $1<k<n-1$ and $\mu(i_{1})=1$. Then $\mu=100$ if $n=3$ and $\mu=11\underbrace{00\ldots 0}_{n-4} 10$ otherwise.
 
 
-  \item Suppose $M$ has exactly $n$ elements. It follows from Item (2)  of Proposition \ref {lem:6} that $M=I$ or $M=\{i_0\}\cup I\setminus \{i_1\}$.
+  \item Suppose $M$ has exactly $n$ elements. It follows from item (2)  of Proposition \ref {lem:6} that $M=I$ or $M=\{i_0\}\cup I\setminus \{i_1\}$.
 
   Suppose $M=I$. It follows from (3) (a) of Lemma \ref{lem:1} that $\mu$ is constant on $I\setminus \{i_1\}$ and $\mu(i_1)\neq \mu(i_2)$.  It follows from our assumption $\mu(i_n)=0$ that $\mu(i_1)=1$ and $\mu(i_k)=0$ for all $2\leq k\leq n$, in which case $\mu$ induces the complement of a path on $M$.%, else if  $\mu(i_1)=1$, then $\mu(i_k)=0$ for all $2\leq k\leq n$, in which case $\mu$ induces a complement of a path on $M$.
 
@@ -1371,7 +1379,8 @@ We denote by $1^k$ the constant word of length $k$ whose all letters are $1$, th
 \end{corollary}
 \begin{proof}
 \begin{enumerate}[$(1)$]
-\item The graph $G_\mu\setminus \{i_0\}$ is isomorphic to the graph $G_{\mu'}$ where $V(G_{\mu'}):=\{i_1,\ldots, i_n\}$ and $\mu':=\mu_{\restriction \{i_2,\ldots, i_n\}}$. If $G_\mu\setminus \{i_0\}$ is not prime, then the graph $G_{\mu'}$ is not prime and we can apply Proposition \ref{lem:6'} to this graph with $n':=n-1$ and deduce that $\mu'$ has $0^{n'-4}$ or $1^{n'-4}$ as a factor. Hence, $\mu$ has $0^{n-5}$ or $1^{n-5}$ as a factor.\\
+\item The graph $G_\mu\setminus \{i_0\}$ is isomorphic to the graph $G_{\mu'}$ where \linebreak $V(G_{\mu'}):=\{i_1,\ldots, i_n\}$ and $\mu':=\mu_{\restriction \{i_2,\ldots, i_n\}}$. If $G_\mu\setminus \{i_0\}$ is not prime, then the graph $G_{\mu'}$ is not prime and we can apply Proposition \ref{lem:6'} to this graph with $n':=n-1$ and deduce that $\mu'$ has $0^{n'-4}$ or $1^{n'-4}$ as a factor. Hence, $\mu$ has $0^{n-5}$ or $1^{n-5}$ as a factor.
+
 The case $G_\mu\setminus \{i_n\}$ not prime can be treated similarly. Apply Proposition \ref{lem:6'} to  the graph $G_{\mu'}$ where $V(G_{\mu'}):=\{i_0,\ldots, i_{n-1}\}$ and $\mu':=\mu_{\restriction \{i_1,\ldots, i_{n-1}\}}$ and $n':=n-1$.
 \item Suppose $G_\mu\setminus \{i_1\}$ is not prime and let $M$ be a nontrivial module. If $M=\{i_2,\ldots, i_n\}$, then $i_0$ must be either adjacent to all elements of $M$ or adjacent to none. Thus $\mu$ is constant on $M$, that is $\mu_{\restriction \{i_2,\ldots, i_n\}}=0^{n-1}$ or $\mu_{\restriction \{i_2,\ldots, i_n\}}=1^{n-1}$. If $M\neq \{i_2,\ldots, i_n\}$, then $M$ is a nontrivial module of $G_\mu'$ where $V(G_{\mu'}):=\{i_2,\ldots, i_n\}$ and $\mu':=\mu_{\restriction \{i_3,\ldots, i_n\}}$. We then apply Proposition \ref{lem:6'} to $G_{\mu'}$ with $n'=n-2$ and deduce that $\mu'$ has $0^{n-6}$ or $1^{n-6}$ as a factor. For the remainder of the proof we may assume that $M$ meets $\{i_2,\ldots, i_n\}$ in a singleton and since $M$ is nontrivial $i_0\in M$. Let $k\neq 0$ be such that $i_k\in M$. Since $i_{k+1}$ separates $i_k$ from $i_0$ we infer that $k+1>n$. This shows that $k=n$, that is $M=\{i_0,i_n\}$. Suppose $\mu(i_n)=1$. Then no vertex in $\{i_2,\ldots,i_{n-2}\}$ is adjacent to $i_n$. Since $M$ is a module no vertex in $\{i_2,\ldots,i_{n-2}\}$ is adjacent to $i_0$ and therefore $\mu$ is constant on $\{i_2,\ldots,i_{n-2}\}$ and takes the value $1$. Thus $\mu$ has $1^{n-3}$ as factor. If $\mu(i_n)=0$, then we obtain that $\mu$ has $0^{n-3}$ as factor.
 \end{enumerate}
@@ -1388,7 +1397,7 @@ In this section we study the relation between embeddings of words and embeddings
 
 
 
-\begin{lemma}\label{lem:pk} Let $\mu$ a $0$-$1$ sequence on  an interval $I$ of $\NN$. Let $\{i_0,i_1,\ldots,i_{k-1}\}\subseteq I$ be such that  $k\geq 5$ and $i_0<i_1\ldots  <i_{k-1}$. If ${G_\mu}_{ \restriction \{i_0, \ldots, i_{k-1}\}}$ is isomorphic to $P_k$, then $\{i_1,\ldots,i_{k-1}\}$ is an interval of $\NN$ and $\mu_{\restriction \{i_3,\ldots, i_{k-1}\}} =1^{k-3}$ and $\mu_{\restriction \{i_1,i_2\}}$ can be  any $0$-$1$ word of length $2$.
+\begin{lemma}\label{lem:pk} Let $\mu$ a $0$-$1$ sequence on  an interval $I$ of $\NN$. Let $\{i_0,i_1,\ldots,\allowbreak i_{k-1}\}\subseteq I$ be such that  $k\geq 5$ and $i_0<i_1\ldots  <i_{k-1}$. If ${G_\mu}_{ \restriction \{i_0, \ldots, i_{k-1}\}}$ is isomorphic to $P_k$, then $\{i_1,\ldots,i_{k-1}\}$ is an interval of $\NN$ and $\mu_{\restriction \{i_3,\ldots, i_{k-1}\}} =1^{k-3}$ and $\mu_{\restriction \{i_1,i_2\}}$ can be  any $0$-$1$ word of length $2$.
 \end{lemma}
 
 \begin{proof} Suppose ${G_\mu}_{ \restriction \{i_0, \ldots, i_{k-1}\}}$ is isomorphic to $P_k$. Since $P_k$ is prime for $k\geq 4$ it follows from Corollary \ref{lem:5} that $\{i_1,\ldots,i_{k-1}\}$ is an interval of $\NN$. Then $\mu(i_{k-1})=1$ because otherwise $i_{k-1}$ would be a vertex of degree at least $3$ in $P_k$ and this is impossible. Similarly, we have $\mu_{i_{k-2}}=1$. Since $i_{k-1}$ is a vertex of degree $1$ in ${G_\mu}_{ \restriction \{i_0, \ldots, i_{k-1}\}}$,  which is isomorphic to $P_k$, we infer that ${G_\mu}_{ \restriction \{i_0, \ldots, i_{k-2}\}}$ is isomorphic to $P_{k-1}$. The required conclusion follows from Lemma \ref{lem:p4} and an induction on $k\geq 5$.
@@ -1399,7 +1408,8 @@ In this section we study the relation between embeddings of words and embeddings
 \begin{lemma}\label{lem:embed-left-left}Let $\mu$ be a $0$-$1$ sequence on an interval $J$ of $\NN$. Let $I:=\{i_0,i_1,\ldots, i_n\}$ be a finite  interval of $\NN$ with $n\geq 2$ and let $w$ be a $0$-$1$ sequence on $I\setminus \{i_0\}$. Suppose $G_w$ embeds into $G_\mu$ and let $f$ be such an embedding. If $f(i_n)=\max(f(I))$, then $f(\{i_2,\ldots, i_n\})$ is an interval of $J$ and $f$ is strictly increasing on $\{i_2,\ldots, i_n\}$ and $\mu_{\restriction f(\{i_3,\ldots, i_n\})}=w_3\ldots w_n$.
 \end{lemma}
 
-\begin{proof}Let $w=w_1\ldots w_n$. We notice at once that we can assume without loss of generality that $w_n=1$. Indeed, if $w_n=0$, then we consider $\overline w$ and $\overline \mu$ and recall that $G_{\overline{w}}$ is the complement of $G_w$. Furthermore, two graphs embed in each other if and only if their corresponding complements embed in each other.\\
+\begin{proof}Let $w=w_1\ldots w_n$. We notice at once that we can assume without loss of generality that $w_n=1$. Indeed, if $w_n=0$, then we consider $\overline w$ and $\overline \mu$ and recall that $G_{\overline{w}}$ is the complement of $G_w$. Furthermore, two graphs embed in each other if and only if their corresponding complements embed in each other.
+  
 Let $f$ be an embedding of $G_w$ into $G_{\mu}$ such that $f(i_n)=\max(f(I))$. If $n=2$, there is nothing to prove. Next we suppose $n\geq 3$. It follows from our assumption $w_n=1$ that $i_n$ has degree $1$ in $G_w$ and $i_{n-1}$ is its unique neighbour. Since $f$ is an embedding we infer that $f(i_n)$ has degree $1$ in $f(G_{w})$. It follows from this and $n\geq 3$ and $f(i_n)=\max(f(I))$  that $\mu(f(i_n))=1$. Hence, $f(i_n)-1$ is the unique neighbour of $f(i_n)$ in $G_\mu$ satisfying $f(i_n)-1<f(i_n)$, and therefore in $f(G_{w})$. Since $f$ is an embedding we must have $f(i_{n-1})=f(i_n)-1$. The proof of the lemma follows by induction on $n\geq 3$.
 \end{proof}
 
@@ -1411,23 +1421,23 @@ It should be noted that $f(\{i_1,i_2,\ldots, i_n\})$ is not an interval of $J$ i
 
 \begin{proof}
 Let $w:=w_1\ldots w_n$. As in the proof of Lemma \ref{lem:embed-left-left} we may assume without loss of generality that $w_n=1$. Then $i_n$ has degree $1$ in $G_w$ and $i_{n-1}$ is its unique neighbour. Let $f$ be an embedding of $G_w$ into $G_\mu$ and suppose $f(i_n)\in \{j_0,j_1\}$. Since $f$ is an embedding we infer that $f(i_n)$ has degree $1$ in $f(G_w)$. Furthermore, since  $G_w$ is prime, $f(G_w)$ is prime too and therefore $\{j_1,\ldots,j_n\}$ is an interval of $\NN$ (Corollary \ref{lem:5}).
- \begin{enumerate}[{Case} 1.]
+ \begin{enumerate}[\textsc{Case} 1:]
 \item $f(i_n)=j_0$. \\
 Let $k\in \NN$ be such that $j_k:=f(i_{n-1})$. It follows from Corollary \ref{cor:6'} that we may assume $k\not \in \{1,n\}$. Since $f$ is an embedding and $j_0=f(i_n)$ it follows  that $j_k$ is the unique neighbour of $j_0$ in $f(G_w)$. It follows from this and $k\not \in \{1,n\}$ that $\mu(j_k)=0$ and $\mu$ is constant on  $\{j_2,\ldots,j_{n}\}\setminus \{j_k\}$ and takes the value $1$. In particular, $j_k$ has at least $j_0$ and $j_{k+1}$ as neighbours.\\
-\textbf{If} $w_{n-1}=1$, then $i_{n-1}$ has degree $2$ in $G_w$ and since $f$ is an embedding $j_k=f(i_{n-1})$ has degree $2$ in $f(G_w)$. It follows from $k\not \in \{1,n\}$ and $\mu(j_k)=0$ that $k=2$. In particular, $\mu_{\restriction \{j_3,\ldots, j_{n}\}}=1^{n-2}$ and $f(G_w)$ embeds $P_{n-1}$. Since $f$ is an embedding we infer that $G_w$ embeds $P_{n-1}$. It follows from Lemma \ref{lem:pk} that $w$ has $1^{n-4}$ as a factor.\\
-\textbf{Else if} $w_{n-1}=0$, then $i_{n-1}$ has degree $n-1$. Since $f$ is an embedding we infer that $j_k$ has degree $n-1$ in $f(G_w)$. This forces $k=n-1$. It follows from Lemma \ref{lem:embed-left-left} applied to $w'=w_1\ldots w_{n-1}$ and $\mu$ that $f$ is strictly increasing on $\{i_2,\ldots, i_n\}$ and $\mu_{\restriction f(\{i_3,\ldots, i_{n-1}\})}=w_3\ldots w_{n-1}$. In particular, $w$ has $1^{n-3}$ as a factor.
+\textsc{If} $w_{n-1}=1$, then $i_{n-1}$ has degree $2$ in $G_w$ and since $f$ is an embedding $j_k=f(i_{n-1})$ has degree $2$ in $f(G_w)$. It follows from $k\not \in \{1,n\}$ and $\mu(j_k)=0$ that $k=2$. In particular, $\mu_{\restriction \{j_3,\ldots, j_{n}\}}=1^{n-2}$ and $f(G_w)$ embeds $P_{n-1}$. Since $f$ is an embedding we infer that $G_w$ embeds $P_{n-1}$. It follows from Lemma \ref{lem:pk} that $w$ has $1^{n-4}$ as a factor.\\
+\textsc{Else if} $w_{n-1}=0$, then $i_{n-1}$ has degree $n-1$. Since $f$ is an embedding we infer that $j_k$ has degree $n-1$ in $f(G_w)$. This forces $k=n-1$. It follows from Lemma \ref{lem:embed-left-left} applied to $w'=w_1\ldots w_{n-1}$ and $\mu$ that $f$ is strictly increasing on $\{i_2,\ldots, i_n\}$ and $\mu_{\restriction f(\{i_3,\ldots, i_{n-1}\})}=w_3\ldots w_{n-1}$. In particular, $w$ has $1^{n-3}$ as a factor.
 
 \item $f(i_n)=j_1$.\\
 Let $k\in \NN$ be such that $j_k=f(i_{n-1})$. It follows from Corollary \ref{cor:6'} that we may assume $k\not \in \{1,n\}$. Since $f$ is an embedding and $j_1=f(i_n)$ it follows  that $j_k$ is the unique neighbour of $j_1$ in $f(G_w)$. It follows from this and $k\not \in \{1,n\}$ that:\\
 $(a)$ $k=2$ and $\mu$ is constant on  $\{j_2,\ldots,j_{n}\}$ and takes the value $1$, or\\
 $(b)$ $k>2$ and $\mu(j_2)=\mu(j_k)=0$ and $\mu$ is constant on  $\{j_3,\ldots,j_{n}\}\setminus \{j_k\}$ and takes the value $1$.\\
-\textbf{If} $w_{n-1}=1$, then $i_{n-1}$ has degree $2$ in $G_w$ and since $f$ is an embedding $j_k=f(i_{n-1})$ has degree $2$ in $f(G_w)$. Then only case $(a)$ holds. Indeed, if not $j_k$ would be adjacent to $j_{k+1}$, $j_1$ and $j_0$ and hence has degree $3$ which is impossible. Thus $\mu_{\restriction \{j_2,\ldots, j_{n}\}}=1^{n-1}$. In particular, $f(G_w)$ has an induced $P_n$ and since $f$ is an embedding we infer that $G_w$ has an induced $P_n$. It follows from Lemma \ref{lem:pk} that $w$ has $1^{n-3}$ as a factor.\\
-\textbf{Else if} $w_{n-1}=0$, then $i_{n-1}$ has degree $n-1$ in $G_w$. Since $f$ is an embedding we infer that $j_k=f(i_{n-1})$ has degree $n-1$ in $f(G_w)$. Then only case $(b)$ holds. Indeed, if not $j_k$ would be adjacent only to $j_1$, $j_3$ and hence has degree $2$ which is impossible. This forces $k=n-1$. It follows that $\mu_{\restriction \{j_3,\ldots, j_{n-3}\}}=1^{n-5}$. In particular, $f(G_w)$ has an induced $P_{n-4}$ and since $f$ is an embedding we infer that $G_w$ has an induced $P_{n-4}$. It follows from Lemma \ref{lem:pk} that $w$ has $1^{n-7}$ as a factor.
+\textsc{If} $w_{n-1}=1$, then $i_{n-1}$ has degree $2$ in $G_w$ and since $f$ is an embedding $j_k=f(i_{n-1})$ has degree $2$ in $f(G_w)$. Then only case $(a)$ holds. Indeed, if not $j_k$ would be adjacent to $j_{k+1}$, $j_1$ and $j_0$ and hence has degree $3$ which is impossible. Thus $\mu_{\restriction \{j_2,\ldots, j_{n}\}}=1^{n-1}$. In particular, $f(G_w)$ has an induced $P_n$ and since $f$ is an embedding we infer that $G_w$ has an induced $P_n$. It follows from Lemma \ref{lem:pk} that $w$ has $1^{n-3}$ as a factor.\\
+\textsc{Else if} $w_{n-1}=0$, then $i_{n-1}$ has degree $n-1$ in $G_w$. Since $f$ is an embedding we infer that $j_k=f(i_{n-1})$ has degree $n-1$ in $f(G_w)$. Then only case $(b)$ holds. Indeed, if not $j_k$ would be adjacent only to $j_1$, $j_3$ and hence has degree $2$ which is impossible. This forces $k=n-1$. It follows that $\mu_{\restriction \{j_3,\ldots, j_{n-3}\}}=1^{n-5}$. In particular, $f(G_w)$ has an induced $P_{n-4}$ and since $f$ is an embedding we infer that $G_w$ has an induced $P_{n-4}$. It follows from Lemma \ref{lem:pk} that $w$ has $1^{n-7}$ as a factor.
 \end{enumerate}
 The proof of the lemma is now complete.
 \end{proof}
 
-\begin{proposition}\label{prop:embed-lmu-finite}Let $\mu$ be a recurrent word on $\NN$ such that $l(\mu)$ is finite. Let $w:=w_0\ldots w_{n-1}$ be a finite word such that $n>l(\mu)+7$. If $G_w$ embeds into $G_\mu$  and $f$ is such an embedding, then $f(-1), f(0) <f(1)<f(2)<\ldots<f(n-1)$ and either $\{f(-1), f(1),f(2),\ldots,f(n-1)\}$  or $\{f(0), f(1),f(2),\ldots,f(n-1)\}$ is an interval of $\NN$ and $w_2\ldots w_{n-1}$ is a factor of $\mu$.
+\begin{proposition}\label{prop:embed-lmu-finite}Let $\mu$ be a recurrent word on $\NN$ such that $l(\mu)$ is finite. Let $w:=w_0\ldots w_{n-1}$ be a finite word such that $n>l(\mu)+7$. If $G_w$ embeds into $G_\mu$  and $f$ is such an embedding, then $f(-1), f(0) <f(1)<f(2)<\ldots<f(n-1)$ and either $\{f(-1), f(1),f(2),\ldots, f(n-1)\}$  or $\{f(0), f(1),f(2),\allowbreak\ldots,f(n-1)\}$ is an interval of $\NN$ and $w_2\ldots w_{n-1}$ is a factor of $\mu$.
 \end{proposition}
 
 \begin{proof} It follows from Corollary \ref{cor:large-prime-restr} that $G_w$ is prime. It follows from our assumption $n>l(\mu)+7$ and Corollary \ref{cor:6'} that $G_w\setminus \{-1\}$ and $G_w\setminus \{0\}$ and $G_w\setminus \{n-1\}$ are also prime. Since $f$ is an embedding it follows that in $f(G_w)$ removal of one of the vertices $f(-1)$ or $f(0)$ or $f(n-1)$ leaves a prime graph. Since $G_w$ is prime and $f$ is embedding it follows that $f(G_w)$ is also prime. It follows from Corollary \ref{lem:5} that $I:= f(V(G_w))\setminus \{\min(f(V(G_w))\}$ is an interval  of $\NN$. It follows from Corollary  \ref{cor:module} that $f(n-1)\in \{\min(f(V(G_w)),\min(I),\max(I)\}$. It follows from Lemma \ref{lem:embed-left-right} that $f(n-1)= \max(f(V(G_w)))$. The required conclusion follows then from Lemma \ref{lem:embed-left-left}.
@@ -1441,7 +1451,7 @@ The proof of the lemma is now complete.
 \begin{lemma} \label{lem:prime-extension}  If  $\mu$ is recurrent word and $u\in \fac(\mu)$, then  there exists  $v\in \{0,1\}^*$ such that $\vert v\vert \geq 4$ and  $vu\in \fac (\mu)$  and $G_{vu}$ is prime.
 \end{lemma}
 \begin{proof}We consider several cases.
-\begin{enumerate}[{Case} 1.]
+\begin{enumerate}[\textsc{Case} 1:]
 \item $\mu$ has $1^4$ as a factor.\\
 We can write $\mu=\alpha 1^4\mu'$ where $\alpha$ is a finite word and $\mu'$ is an infinite $0$-$1$ sequence. Since $\mu$ is recurrent $\fac(\mu)=\fac(1^4\mu')=\fac(\mu')$. Hence, we may assume without loss of generality that  $\alpha$ is the empty word. Let $u\in \fac(\mu')$. There exists then $\beta \in \fac(\mu')$ such that $1^4\beta u\in \fac(\mu)$. It follows from Proposition \ref{lem:6'} that $G_{1^4 \beta u}$ is prime. Choose $v:=1^4 \beta$.
 \item $\mu$ has $0^4$ as a factor.\\
@@ -1462,7 +1472,7 @@ The proof of the lemma is now complete.
 We use induction on the length $n\geq 1$ of $w$ to prove the following statement: $\mu_{\restriction \{i_4,j_1,\ldots,j_{n}\}}=1w_1\ldots w_{n}$ and if $w\neq 1^n$, then for all $i\in \{1,\ldots,n\}$, $f$ maps the vertex of $G_{1^4 w}$ corresponding to $w_i$ to the vertex $j_i$.
 
 For the basis case suppose $w\in \{0,1\}$. If $w=1$, then $G_{1^4 w}=G_{1^5}$ is a path on six vertices. Since $f$ is an embedding we infer that $f(G_{{\bf 1}^4 w})$ is a path on six vertices. It follows from Lemma \ref{lem:pk} that $\mu(i_4)=\mu(j_1)=1$ and hence $1w=11$ is a factor of $\mu$ as required. Now suppose $w=0$ and note that $G_{1^4 w}$ has exactly one vertex of degree four.
-We prove that $\mu(j_1)=0$. Suppose for a contradiction that $\mu(j_1)=1$. Then $\mu(i_4)=0$ because otherwise  $f(G_{1^4 w})$ wont have a vertex of degree four and since $f$ is an embedding neither will $G_{1^4 w}$ which is impossible. But then in $f(G_{1^4 w})$ the vertex $i_4$ which has degree four is adjacent to the vertex $j_1$ which has degree one and hence in $G_{1^4 w}$ the vertex of degree four is adjacent to a vertex of degree one and this is not possible. A contradiction. Hence, our supposition that $\mu(j_1)=1$ is false, that is $\mu(j_1)=0$ as required. Now since $f(G_{1^4 w})\setminus \{j_1\}$ is a path on five vertices it follows from Lemma \ref{lem:pk} that $\mu(i_4)=1$ and hence $1w=10$ is a factor of $\mu$ as required.
+We prove that $\mu(j_1)=0$. Suppose for a contradiction that $\mu(j_1)=1$. Then $\mu(i_4)=0$ because otherwise  $f(G_{1^4 w})$ will not have a vertex of degree four and since $f$ is an embedding neither will $G_{1^4 w}$ which is impossible. But then in $f(G_{1^4 w})$ the vertex $i_4$ which has degree four is adjacent to the vertex $j_1$ which has degree one and hence in $G_{1^4 w}$ the vertex of degree four is adjacent to a vertex of degree one and this is not possible. A contradiction. Hence, our supposition that $\mu(j_1)=1$ is false, that is $\mu(j_1)=0$ as required. Now since $f(G_{1^4 w})\setminus \{j_1\}$ is a path on five vertices it follows from Lemma \ref{lem:pk} that $\mu(i_4)=1$ and hence $1w=10$ is a factor of $\mu$ as required.
 
 Next we consider the inductive case. We first note that if $w = 1^n$, then $G_{1^4 w}$ is a path on $n + 5$ vertices. We apply Lemma \ref{lem:pk} with $k=n+5$ and deduce that $\mu_{\restriction \{i_3,i_4,j_1,\ldots,j_{n}\}}=1^{n+2}$ and hence $1w$ is a factor of $\mu$. We now assume that $w\neq 1^n$. Suppose that $w_1\ldots w_{n-1}=1^{n-1}$. Then $G_{1^4 w_1\ldots w_{n-1}}$ is a path on $n+4$ vertices. It follows from  Lemma \ref{lem:pk} that $\mu_{\restriction \{i_3i_4,j_1,\ldots,j_{n-1}\}}= 1^{n+1}$. From our assumption that $w\neq 1^n$ we deduce that $w_n=0$. Hence, $G_{1^4 w}$ has a unique vertex of degree $n+4$ and this vertex is associated to $w_n$. Since $f$ is an embedding and $\mu_{\restriction \{i_3i_4,j_1,\ldots,j_{n-1}\}}= 1^{n+1}$ it follows that the image under $f$ of the vertex associated to $w_n$ must be $j_n$ and $j_n$ has degree $n+4$. This shows that $\mu(j_n)=0$ and hence $1w$ is a factor of $\mu$.
 
@@ -1527,7 +1537,7 @@ Let $\mu$ be a $0$-$1$ sequence. Then every bound of $\age(G_\mu)$ is one of the
   \item Finite comparability graphs of posets of dimension two, that is, finite permutation graphs.
 \end{enumerate}
 
-For example if $\mu=11111...$, then the bounds of $\age(G_\mu)$ listed according to their type are:
+For example if $\mu=11111\ldots$, then the bounds of $\age(G_\mu)$ listed according to their type are:
 \begin{enumerate}[$(a)$]
   \item Odd cycles of length at least 5. These are of type (1).
   \item Even cycles of length at least 6. These are of type (2).
@@ -1612,7 +1622,7 @@ A vertex $x$ of a graph $G$ is $-1$-\emph{extremal} if either $x$ is not adjacen
 \begin{lemma}\label{lem:argument-pouzet}Let $\mathcal{C}$ be a hereditary class of finite graphs which is $1^-$-well-quasi-ordered. Then $\mathcal{C}$ has only finitely many bounds having a $-1$-extremal vertex.
 \end{lemma}
 \begin{proof}
-Since $\mathcal{C}$ is w.q.o. there are only finitely many bounds of $\mathcal{C}$ having a vertex adjacent to all other vertices. Let $(G_n)_{n\in \NN}$ be a sequence of bounds of $\mathcal{C}$ such that each $G_n$ has a  $-1$-extremal vertex $x_n$. We may suppose  that there is a  unique vertex $y_n$ distinct from $x_n$ and not adjacent to $x_n$. Let $H_n:={G_n}_{\restriction V(G_n)\setminus \{x_n\}}$. Since $\mathcal{C}$ is $1^-$-well-quasi-ordered from the sequence $(H_n, y_n)$ we can extract an increasing subsequence. Clearly, if $(H_n, y_n)$ embeds into $(H_m, y_m)$, then $G_n$ embeds into $G_m$. This contradicts the fact that $\{G_n: n\in \NN\}$ forms an antichain.
+Since $\mathcal{C}$ is w.q.o.~ there are only finitely many bounds of $\mathcal{C}$ having a vertex adjacent to all other vertices. Let $(G_n)_{n\in \NN}$ be a sequence of bounds of $\mathcal{C}$ such that each $G_n$ has a  $-1$-extremal vertex $x_n$. We may suppose  that there is a  unique vertex $y_n$ distinct from $x_n$ and not adjacent to $x_n$. Let $H_n:={G_n}_{\restriction V(G_n)\setminus \{x_n\}}$. Since $\mathcal{C}$ is $1^-$-well-quasi-ordered from the sequence $(H_n, y_n)$ we can extract an increasing subsequence. Clearly, if $(H_n, y_n)$ embeds into $(H_m, y_m)$, then $G_n$ embeds into $G_m$. This contradicts the fact that $\{G_n: n\in \NN\}$ forms an antichain.
 \end{proof}
 
 \begin{corollary}\label{cor:argument-pouzet}
@@ -1637,8 +1647,9 @@ $\{i'_2,\ldots,i'_n\}$ into an interval and in that order. Hence, such an embedd
 
 \section{Conclusion}
 
-This work on hereditary classes of finite graphs containing relatively few primes puts a light on hereditary classes which are  well-quasi-ordered and also on those made  of  permutation graphs. The result of \cite{chudnovsky} was crucial in proving that our list of hereditary classes of graphs which are minimal prime was complete. Kim \cite{kim} obtained for tournaments a result similar to Chudnovski and al \cite{chudnovsky}. It remains to see if results similar to ours can be obtained in the case of tournaments;  and also, if  they shed light on the case of binary relations and binary relational structures and allow to solve the problems mentioned in the text about minimal prime hereditary classes. Among questions which interest us are first the rank  of minimal prime classes of permutation graphs; in this respect note that  it is unknown if there are hereditary well-quasi-ordered classes of graphs with arbitrary countable rank (see \cite{pouzet-sobrani-SP}). Next, the question to know whether well-quasi-ordered hereditary classes of finite graphs are better-quasi-ordered. \\
-A consequence of our study is the existence  of an uncountable antichain of well-quasi-ordered ages of permutation graphs. The existence of uncountably many  well-quasi-ordered ages of binary structures was obtained in 1978 \cite {pouzettr}. This was obtained by means of an encoding via uniformly recurrent sequences. The same existence  for graphs, permutation graphs or posets, is a nontrivial fact which requires work.  The same encoding than the one we use in this paper was used first in 1992 \cite{sobranithesis} and in 2002 \cite{sobranietat}. In Chapter 5 of \cite{oudrar} the first author proved with a simpler encoding the existence of uncountably many hereditary classes of oriented graphs which are  minimal prime.  We conclude by mentioning the existence of uncountably many  well-quasi-ordered ages of permutation graphs with distinct enumeration functions (alias profile) due to Brignall and Vatter \cite{brignall-vatter2}.
+This work on hereditary classes of finite graphs containing relatively few primes puts a light on hereditary classes which are  well-quasi-ordered and also on those made  of  permutation graphs. The result of \cite{chudnovsky} was crucial in proving that our list of hereditary classes of graphs which are minimal prime was complete. Kim \cite{kim} obtained for tournaments a result similar to Chudnovski et al.~\cite{chudnovsky}. It remains to see if results similar to ours can be obtained in the case of tournaments;  and also, if  they shed light on the case of binary relations and binary relational structures and allow to solve the problems mentioned in the text about minimal prime hereditary classes. Among questions which interest us are first the rank  of minimal prime classes of permutation graphs; in this respect note that  it is unknown if there are hereditary well-quasi-ordered classes of graphs with arbitrary countable rank (see \cite{pouzet-sobrani-SP}). Next, the question to know whether well-quasi-ordered hereditary classes of finite graphs are better-quasi-ordered.
+
+A consequence of our study is the existence  of an uncountable antichain of well-quasi-ordered ages of permutation graphs. The existence of uncountably many  well-quasi-ordered ages of binary structures was obtained in 1978 \cite {pouzettr}. This was obtained by means of an encoding via uniformly recurrent sequences. The same existence  for graphs, permutation graphs or posets, is a nontrivial fact which requires work.  The same encoding than the one we use in this paper was used first in 1992 \cite{sobranithesis} and in 2002 \cite{sobranietat}. In chapter 5 of \cite{oudrar} the first author proved with a simpler encoding the existence of uncountably many hereditary classes of oriented graphs which are  minimal prime.  We conclude by mentioning the existence of uncountably many  well-quasi-ordered ages of permutation graphs with distinct enumeration functions (alias profile) due to Brignall and Vatter \cite{brignall-vatter2}.
 
 \section*{Acknowledgements}
 The authors would like to sincerely thank  Robert Brignall for bringing to their attention several facts, notably pin sequences and labelled classes of permutations. The authors also thank two anonymous referees for their careful reading of the manuscript and for their valuable suggestions.
